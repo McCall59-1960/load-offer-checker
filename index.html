@@ -129,15 +129,15 @@
         padding:11px 0; border-bottom:1px solid var(--line);
       }
       .confirm-list .row:last-child{ border-bottom:none; }
-      .confirm-list dt{ color:var(--ink-soft); font-size:17px; min-width:0; }
-      .confirm-list dd{ margin:0; font-size:24px; font-weight:800; white-space:normal; text-align:right; min-width:0; overflow-wrap:anywhere; }
+      .confirm-list dt{ color:var(--ink-soft); font-size:17px; min-width:6.5em; flex:1 1 auto; }
+      .confirm-list dd{ margin:0; font-size:24px; font-weight:800; text-align:right; flex:0 1 auto; overflow-wrap:normal; }
 
       /* Verdict — the call banner leads the screen */
       .call-banner{
         border-radius:var(--radius); padding:22px 16px; text-align:center; margin-bottom:16px;
         border:3px solid transparent;
       }
-      .call-banner .call-word{ font-size:46px; font-weight:900; letter-spacing:.01em; line-height:1.08; overflow-wrap:anywhere; }
+      .call-banner .call-word{ font-size:46px; font-weight:900; letter-spacing:.01em; line-height:1.08; overflow-wrap:break-word; }
       .call-banner.cond .call-word{ font-size:32px; line-height:1.15; }
       .call-banner .call-sub{ font-size:18px; margin-top:8px; font-weight:600; }
       .call-banner.good{ background:var(--green-bg); border-color:var(--green); color:var(--green); }
@@ -145,16 +145,31 @@
       .call-banner.loser{ background:var(--red-bg); border-color:var(--red); color:var(--red); }
       .call-banner.cond{ background:var(--orange-bg); border-color:var(--orange-line); color:var(--orange); }
       @media (max-width:420px){ .call-banner .call-word{ font-size:40px; } .call-banner.cond .call-word{ font-size:28px; } }
-      /* Phone width: every money/verdict line fits — labels and amounts
-         shrink and wrap instead of running off the right edge. */
+      /* Phone width: every money/verdict line fits — the LABEL wraps and
+         shrinks; a dollar figure never breaks in the middle. Amounts sit
+         at their natural (longest-token) width and the label takes what's
+         left, so "$303.54" always reads whole on one line. */
       @media (max-width:480px){
+        .wrap{ padding:0 10px 32px; }
+        .banner{ margin:0 -10px 16px; }
+        .card{ padding:16px 12px; }
+        .money-lines .row, .zone-lines .row, .confirm-list .row, .found-list .row{ gap:10px; }
         .money-lines dd{ font-size:21px; }
-        .money-lines .row.keep dd{ font-size:31px; }
+        .money-lines .row.keep dd{ font-size:30px; }
         .money-lines .row.keep dt{ font-size:19px; }
-        #vFirst100{ font-size:18px; }
+        #vFirst100{ font-size:17px; }
         .confirm-list dd{ font-size:21px; }
         .zone-lines dd{ font-size:18px; }
         .per-mile{ font-size:20px; }
+        table.zones{ font-size:14px; }
+        table.zones th, table.zones td{ padding:7px 5px; }
+      }
+      @media (max-width:360px){
+        .money-lines dd{ font-size:19px; }
+        .money-lines .row.keep dd{ font-size:27px; }
+        .confirm-list dd{ font-size:19px; }
+        .zone-lines dd{ font-size:16px; }
+        #vFirst100{ font-size:16px; }
       }
 
       .band{
@@ -172,8 +187,8 @@
         display:flex; justify-content:space-between; align-items:baseline; gap:14px;
         padding:12px 0; border-bottom:1px solid var(--line);
       }
-      .money-lines dt{ font-size:18px; color:var(--ink-soft); min-width:0; }
-      .money-lines dd{ margin:0; font-size:24px; font-weight:800; white-space:normal; text-align:right; min-width:0; overflow-wrap:anywhere; }
+      .money-lines dt{ font-size:18px; color:var(--ink-soft); min-width:6.5em; flex:1 1 auto; }
+      .money-lines dd{ margin:0; font-size:24px; font-weight:800; text-align:right; flex:0 1 auto; overflow-wrap:normal; }
       .money-lines .row.keep{ border-bottom:none; padding-top:16px; }
       .money-lines .row.keep dt{ font-size:21px; font-weight:800; color:var(--ink); }
       .money-lines .row.keep dd{ font-size:40px; font-weight:900; }
@@ -191,8 +206,8 @@
         padding:10px 0; border-bottom:1px solid var(--line);
       }
       .zone-lines .row:last-child{ border-bottom:none; }
-      .zone-lines dt{ color:var(--ink-soft); font-size:16px; min-width:0; }
-      .zone-lines dd{ margin:0; font-size:20px; font-weight:800; text-align:right; min-width:0; overflow-wrap:anywhere; }
+      .zone-lines dt{ color:var(--ink-soft); font-size:16px; min-width:6.5em; flex:1 1 auto; }
+      .zone-lines dd{ margin:0; font-size:20px; font-weight:800; text-align:right; flex:0 1 auto; overflow-wrap:normal; }
       .ask{
         background:var(--red-bg); border:1px solid var(--red); color:var(--red);
         border-radius:10px; padding:13px 14px; font-weight:800; font-size:18px; margin-top:14px;
@@ -283,8 +298,8 @@
       .found-list{ margin:10px 0 0; }
       .found-list .row{ display:flex; justify-content:space-between; gap:12px; padding:8px 0; border-bottom:1px solid var(--line); }
       .found-list .row:last-child{ border-bottom:none; }
-      .found-list dt{ color:var(--ink-soft); font-size:16px; min-width:0; }
-      .found-list dd{ margin:0; font-weight:800; font-size:18px; white-space:normal; text-align:right; min-width:0; overflow-wrap:anywhere; }
+      .found-list dt{ color:var(--ink-soft); font-size:16px; min-width:6.5em; flex:1 1 auto; }
+      .found-list dd{ margin:0; font-weight:800; font-size:18px; text-align:right; flex:0 1 auto; overflow-wrap:normal; }
       .field.filled input, .field.filled select{ border-color:var(--green); background:#f2fbf5; box-shadow:0 0 0 2px var(--green-bg); }
       .field.filled label::after{ content:" · from screenshot"; color:var(--green); font-size:13px; font-weight:700; }
       .confirm-shot{ margin-bottom:16px; }
