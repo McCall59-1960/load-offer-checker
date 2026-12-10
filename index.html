@@ -137,7 +137,7 @@
         border-radius:var(--radius); padding:22px 16px; text-align:center; margin-bottom:16px;
         border:3px solid transparent;
       }
-      .call-banner .call-word{ font-size:46px; font-weight:900; letter-spacing:.01em; line-height:1.08; overflow-wrap:break-word; }
+      .call-banner .call-word{ font-size:46px; font-weight:900; letter-spacing:.01em; line-height:1.08; overflow-wrap:normal; word-break:normal; }
       .call-banner.cond .call-word{ font-size:32px; line-height:1.15; }
       .call-banner .call-sub{ font-size:18px; margin-top:8px; font-weight:600; }
       .call-banner.good{ background:var(--green-bg); border-color:var(--green); color:var(--green); }
@@ -155,8 +155,13 @@
         .card{ padding:16px 12px; }
         .money-lines .row, .zone-lines .row, .confirm-list .row, .found-list .row{ gap:10px; }
         .money-lines dd{ font-size:21px; }
-        .money-lines .row.keep dd{ font-size:30px; }
-        .money-lines .row.keep dt{ font-size:19px; }
+        /* Hero keep figure: stack the label ABOVE the amount so the amount
+           owns the full row width, and size it with clamp() — on a narrow
+           or text-zoomed phone (~320px) it shrinks instead of breaking
+           mid-number. white-space:nowrap (set above) forbids the split. */
+        .money-lines .row.keep{ flex-direction:column; align-items:stretch; gap:2px; }
+        .money-lines .row.keep dt{ font-size:19px; min-width:0; }
+        .money-lines .row.keep dd{ font-size:clamp(28px, 10vw, 34px); text-align:left; }
         #vFirst100{ font-size:17px; }
         .confirm-list dd{ font-size:21px; }
         .zone-lines dd{ font-size:18px; }
@@ -166,17 +171,20 @@
       }
       @media (max-width:360px){
         .money-lines dd{ font-size:19px; }
-        .money-lines .row.keep dd{ font-size:27px; }
+        .money-lines .row.keep dd{ font-size:clamp(26px, 9.5vw, 32px); }
         .confirm-list dd{ font-size:19px; }
         .zone-lines dd{ font-size:16px; }
         #vFirst100{ font-size:16px; }
+        .call-banner .call-word{ font-size:34px; }
+        .call-banner.cond .call-word{ font-size:24px; }
+        .band .word{ font-size:36px; }
       }
 
       .band{
         border-radius:var(--radius); padding:18px 16px; text-align:center; margin-bottom:16px;
         border:2px solid transparent;
       }
-      .band .word{ font-size:44px; font-weight:900; letter-spacing:.02em; line-height:1.05; overflow-wrap:anywhere; }
+      .band .word{ font-size:44px; font-weight:900; letter-spacing:.02em; line-height:1.05; overflow-wrap:normal; word-break:normal; }
       .band .vs{ font-size:17px; margin-top:6px; font-weight:600; }
       .band.take{ background:var(--green-bg); border-color:var(--green); color:var(--green); }
       .band.thin{ background:var(--yellow-bg); border-color:#c79a00; color:var(--yellow); }
@@ -189,9 +197,13 @@
       }
       .money-lines dt{ font-size:18px; color:var(--ink-soft); min-width:6.5em; flex:1 1 auto; }
       .money-lines dd{ margin:0; font-size:24px; font-weight:800; text-align:right; flex:0 1 auto; overflow-wrap:normal; }
+      /* Pure-amount cells never break mid-number. (Phrase-valued cells —
+         the floor-total breakdown, the first-100 note — keep wrapping at
+         their spaces instead; their amount tokens stay whole.) */
+      #vAllIn, #vTake, #vFuel{ white-space:nowrap; }
       .money-lines .row.keep{ border-bottom:none; padding-top:16px; }
       .money-lines .row.keep dt{ font-size:21px; font-weight:800; color:var(--ink); }
-      .money-lines .row.keep dd{ font-size:40px; font-weight:900; }
+      .money-lines .row.keep dd{ font-size:40px; font-weight:900; white-space:nowrap; }
       #vFirst100{ font-size:20px; }
       .per-mile{ text-align:center; font-size:22px; font-weight:800; margin:10px 0 2px; }
       .per-mile small{ display:block; font-size:15px; font-weight:400; color:var(--ink-soft); margin-top:3px; }
