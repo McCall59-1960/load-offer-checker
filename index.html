@@ -1,0 +1,1613 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#083a66" />
+    <meta name="application-name" content="Load Offer Checker" />
+    <meta name="apple-mobile-web-app-title" content="Load Offer Checker" />
+    <link rel="icon" type="image/png" sizes="512x512" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAAkCElEQVR4nO3daXiU1dnA8ZnJTkKGMGRfyAKBJCwJEDYxqKBsKrgL2ldr1WK1ttJardRqpdpWa2vV2lat1lbaSt21IipSETCyhSUkELIRErI5hISwZJt5P4RLIIZMlpk55znn//vgVZCG2wzc/znPbObghY+bAAD6sYgeAAAgBgEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQFAEAAE0RAADQlG9HfbHoGQAAAnACAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0BQBAABNEQAA0JSv6AEAj/Dz9Wn67Dl3fbXw2Xc3n2hx11cDJMEJAGoym82iRwBkRwCgJtY/4BIBgJo4AQAuEQCoif0PuEQAoCZOAIBLBABqMvMoAOAKAYCaOAAALhEAqMlioQCACwQAauIxAMAlAgBVEQDABQIANXEAAFwiAFATl4AAlwgA1MT+B1wiAFATrwMAXCIAUBOXgACXCADUxOsAAJcIANTEAQBwiQBATTwGALhEAKAmHgMAXCIAUBP7H3CJAEBNnAAAlwgA1MT6B1wiAFATJwDAJQIANfE6AMAlAgA18TRQwCUCADVxBQhwiQBATTwGALhEAKAmAgC4RACgJvY/4BIBgJp4EBhwiQBATZwAAJcIANRksfBnG3CBvyRQEwcAwCUCADXxLCDAJV/RAwDuYbGYQ4ODwgYPGjI4OCx0UEZyrBu/ePn7T9Tam2rtTbWHG2s6//lVY+3hpqq6horaw0eOHnfj7wV4jTlw+u2iZwB6yxoSNDzKNjzaNjx6WOc/4yKGhIUGhw0eFBocJOpef/OJloO1hw/WHK6osR+sPVxRc7i0qr6kss7e2CxkHqCXCADkNXhQ4LiR8VmjEsanxo9Jjk2MGTZk8CDRQ/VBY/OJ0qq6ksr6ksq6ksr6/QdrC8uqG5s5LkAWBAAS8ffznTomOTsjKTM1ITM1ISUuXL1L+TX2xsKy6sLy6r1lhwrLqwvLqjkoQBQCAPEykmMuyk6fNTnt/MzUQYH+osfxtlp70879B3ftP9j5z+LKOofDKXooaIEAQIygAL/5542fN33srMlpUTar6HEkcuxky56Sqp37K7cXlm8pKCssr6YH8BACAK+yWMwzJ4xaPGfKogsmDB4UKHocA2g+0ZK398CWgrItBeVbC8oq6xpETwR1EAB4ydgRcYvnTLnu4skx4UNEz2JgNfbGTTuLN+7cv2FncX5JJYcDDAQBgMfNmTpm2Y1zcrJSRQ+imsbmE7n5JRt3FG/aVby1oKylrV30RDAYAgBP8fWxXDM7+54ll4wdESd6FvWdbG3btLN43ba967bu3bGvosPhED0RDIAAwP38/XxvW5Tzg8UXx0cOFT2Ljhqbj6/fXrRu69512/buLa8WPQ7kRQDgZvOmj33iB9emxEWIHgQmk8k0+uoHDlTbRU8BSfFeQHCbEfERT/zgurnTxogeBECvEAC4QUhQwE+/veCua2f5+/EnCjAM/rpioCamJf79F7cmx4aLHgRA3xAA9J/ZbL77+tkrll7h5+sjehYAfUYA0E82a8iLD36bK/6AcREA9Mf0cSNeXXFb9LAhogcB0H8EAH123SWTn3/gJh7vBYyOv8Pomx/dOGfF0ivUe5t+QEMEAH3w0G0L7795vugpALgHAUBvPXbnVfcsuUT0FADcxiJ6ABjDfTfNZ/sDiiEAcO2Wy89/+PaFoqcA4GYEAC5cMHH0H368RPQUANyPAKAnidHDVq643deHPyeAgviLjXPy9/P992NLh1qDRQ8CwCMIAM7pl3dcMT41XvQUADyFAKB7F2Wn3XXtLNFTAPAgAoBuBAX4PfuTG3m5L6A2AoBuLL/lsqSYYaKnAOBZBABdpcRF3H39bNFTAPA4AoCu+IAXQBMEAGeZlJ54xYUTRE8BwBsIAM5y/80LRI8AwEt4N1CclpEcM3/6WNFT9F9rW3vZoa9Kq+rrG45+deToshvmuOsrxy/4cYC/ry00eKg1xGYNsVmDh1qDbaEhMeFDEqJsw6Nt4WGD3fV7AV5DAHDa3ddfbLinflbWNXyUm5+7u3TzntLig3UdDkfnz/v6WNwYgJMtrV8dOVpV13CuXxAU4BcfOTQhytbZg7TE6LSkmOTYcIvFYN9PaIUA4BRryKCrZ00SPUVv1R1uenX1F699tHlXcaXoWUwmk+lES1tRRW1RRe2ZPxno7zc6KTo9KSYjOSY9OXZMSmxcRJioCYFvIgA45Ya5UwYF+ouewrV9B2oe//vqVR9vbu9wiJ7FhZOtbTv2VezYV/H1z0TZrJPHJE/JSMpOT5qQNjw4MEDgeAABwCk3zp8megQXGpqOPfjnt15+b4PD4RQ9Sz/V2Bvf/Szv3c/yTCaTj8WSkRI7JSNp2rgRF01Ki7SFip4O2iEAMJlMpqSYYVmjhoueoif/3bjru4++Ym9sFj2I23Q4HLv2H9y1/+ALb683mUwZyTEXZqfNyk6fkTkyJIiTAbyBAMBkMpmukvjqv9PpXP7cm7//50eiB/GsPaWH9pQeeva1tX6+PpMzki/KHj1/+rjMUQmi54LKCABMJpNp/vRxokfoXmtb+3dWvPz62q2iB/GetvaOjTv3b9y5f8WL78VFhF2ek3lZTuaMzFQ+lgduRwBgsoYEZWckiZ6iG06nU7ft30VlXcNzr6977vV1QwYPWjBj3OXnZ86aks5Dx3AXAgDTzImj5bx3+bM/vaXz9j/TkaPHV67OXbk6NyjA77KczMVzps6enC7nrQYDIQAwzRg/QvQI3fhkc4Hy1/374URL26qPt6z6eEt42ODrLp68eM6UCaOlfvQeMiMAME3OSBY9Qlctbe13Pf6q02nUp3t6QX3D0WdXrX121drUhMglc6cunjMlIcomeigYDEdI3fn5+kj4wb/Pv/m/A9V20VMYQ1FF7cPPv5N2zfIr73129abdxn2RBLyPE4DuUhMiA/39RE9xFofD+cf/fCp6CoNxOJyrN+1evWl3QpTtOwvPv/nS8yKG8soyuMAJQHejE2NEj9DVum17ufvfbxU19of+8vaIK+6/8cEX1ucVcRUNPeAEoLu0pGjRI3T14Re7RY9geG3tHW98uvWNT3kOFXrCCUB3KXHhokfoasOO/aJHALRAAHQXFzFU9AhncTqdRQdqRE8BaIEA6C4uUq53qLc3Nh8/2Sp6CkALBEB3UTar6BHO0nTspOgRAF0QAK0F+vvJ9hzQtvYO0SMAuiAAWgsLDRY9QleG+FQyQA0EQGvWkCDRI3QVGhwoegRAFwRAa/5+0r0QxBoySMIsAUoiAFrz8/URPUI3kmMjRI8AaIEAaE3OAEwZI+On0wDqIQBaa++Q8Sk3OVmjRI8AaIEAaO1kS5voEbpxybQMPvUQ8AICoDU5X3MbHBhw5UUTRU8BqI8AaE3OAJhMpmU3XGKxmEVPASiOAGjtRIukARidGH3jvGmipwAURwC0Ju0JwGQy/fquq/lMK8CjCIDW2to7jp1sET1F98JCg1euuF3OJ6oCaiAAujtYc1j0COc0I3Pkn3/6fzwYAHgIAdBdhcQBMJlMS+ZOffnn35HwLSsABRAA3VXUyP7x69denL32uXvjIuT64BpAAQRAd5KfADpNSk/c+o+HbluUYzZzOQhwGwKgu4pa2U8AnawhQU/fe8MXLy2ff9440bMAiiAAuttnqE9gH58a/8bjd375yoO3LcoZPIhPDgAGhADoLr+48oSU7wjUg3Ej4p6+94YD7//2348tve6SyTZriOiJAEPiyRW6a+9w7NhXMW1ciuhB+iwowG/hzKyFM7OcTuee0kMbduzfUVSRt69iX3l1S1u76OkAAyAAMG3eU2rEAHzNbDaPSYkdkxLb+UOHw1lV31BaVS92KkB+BACmL/eUih7BnSwWc3zk0PjIoaIHAWTHYwAwbd5TJnoEAAIQAJiq6hp2F1eKnkJqAf5+okcA3I9LQDCZTKa3/rd97Ig40VPI68D7TxRV1O4sqti5v3JnUUV+SVV9w1HRQwEDZQ6cfrvoGSDe6MTovJUPi57CSOyNzQWlhwrKDhWWVe8urtxdXHn0+EnRQwF9QwBwyvaVD6clRouewqicTmdpVf2u/ZV5+yq27S3fVnigsfm46KEAFwgATnnw1sse+PaloqdQhNPpLK6s21pQnru7ZNOu4oKyQw6HU/RQQFcEAKcMj7btWfVLHwvPC3C/xubjufmln+cVrdu6d0dRBTGAJAgATnt1xW1XXTRJ9BSKO3L0+Prt+9ZuKVyTm3+g2hjvxAdVEQCcNjEtccOLPxU9hUYKy6vXbNr93427Nu0q5lgA7yMAOMvHf/zxjMyRoqfQTn3D0fc+3/HOZ3mfbils73CIHge6IAA4y/zzxr3x+J2ip9CXvbH59bVb//3R5tzdJaJngfoIALr68JllMyeMEj2F7kqr6v/23sa/f7Cx1t4kehYoiwCgq9GJ0ZtfedDP10f0IDC1dzg+2LDzudfXfbZ9n+hZoCACgG48dudV9yy5RPQUOG1XceWzr6197ePNrXzUAdyHAKAbIUEBO//1SEz4ENGD4CxVdQ1Pvrrm5fc2nGw12Ie4QU686gfdaD7Rcudv/uF08sREucRGhP1u2fV7X39s6VUXcI0OA0cA0L0Pv8j/zSurRU+BbkTaQn+/bHHeyod51R4GiEtAOCeLxfzOk3fPnpwuehCc0/q8oh/+9p+F5dWiB4EhcQLAOTkczpsefrGihrcrkFdOVuqXrzz4yNJF/n58tgf6jACgJ4cbj11z/5+OHOWdjeXl5+tz77fmbXppeeaoBNGzwGAIAFzYtf/ggh8+xbvbSy4jOWb98/ffff1s0YPASAgAXNu+98CCH/6hsfmE6EHQEz9fn998/5rXHlsaGhwoehYYAwFAr2wrLL/0nqdogPwun5m17i/3JUTZRA8CAyAA6K2tBeWzv/fEwdrDogeBC+lJMeufv3/cyHjRg0B2BAB9kF9SNePWX23eUyp6ELgQaQv94A8/TE+KET0IpEYA0Dd1h5tmf++3z762VvQgcMFmDVn99D2pCZGiB4G8CAD6rK29496nV11z33P1DUdFz4KeRAwNXf30sqSYYaIHgaQIAPrp/Q07s254+K1120UPgp7EhA/58JllNmuI6EEgIwKA/rM3Ni/52V+u/skf+XBzmSVE2V76+S1ms1n0IJAOAcBA/XfjrqwbHnrs5fePn2wVPQu6d8nUjJ/83zzRU0A6vBkc3CZ62JCf33b5t+ZP87Fwx0I6HQ7HvLt//3lekehBIBECADdLTYi8/+YF116cTQZkU2NvnPStR+yNzaIHgSz4Kwo3K6qoveWRlzKXPMQHV8kmymb9xXcXiZ4CEuEEAA8KDxu89KoLbls0MzxssOhZYDKZTA6Hc9otj+7af1D0IJACAYDH+fv5LpyZdduinPOzUkXPAtOGHfsvvvO3oqeAFAgAvGdEfMSN86YtmTs1PnKo6Fm0duODL7zx6VbRU0A8AgBvM5vNOVmp116cvXBmFi9QEuJAtT3j2p91OByiB4FgBADC+PpYLpg4etEFExbMGBdls4oeRy9LfvYXXsUNAgDxzGbzxLThl84YP3fa2HEj43jNqhd8savkojseFz0FBCMAkEt42OBZ2emzJ6dfMHFUbESY6HFUNv2Wx/L2HRA9BUQiAJDXiPiInKxROVmp52WOjCMG7vbPD3O/s+Jl0VNAJAIAY4iNCJs2NmXKmOQpY5LHjogL9PcTPZHhtba1Jy+8jxcG64wAwHh8fSwZKbETRydmjUoYnxqfkRw7KNBf9FCGtPRXf3/l/Y2ip4AwvqIHAPqsvcOxs+jgzqJTL2e1WMwj4iLGjogfNzJu7Ii4cSPiePCgly49fzwB0BknACgoLDQ4MzX+gz/cI3oQ2Z1oaYubv4z38dYWbwYHBTU0HeN9j3sjKMBv1uR00VNAGAIAaO3ynEzRI0AYAgBo7aJJaaJHgDAEAHCt+qsjDodT9BQeERM+hPfh0BbPAgJcG3f9z1vbO+IjhyZG29KSYzKSYzOSY5R5OcKktMT3N+wUPQUEIABAr7S2tZdU1pVU1q3dUtj5M/5+vuNHxk8dmzJrclpO1qigAKPGYCIB0BUBAPqpta19S0HZloKyZ177JCjA78JJaYvnTFkwY7zhSjAxbbjoESAGAQDc4ERL2wcbd32wcVdocOBNl874/nWzDPShN5PSEkWPADF4EBhwp6ZjJ5957ZP0a5Z//4mVRnmbnbDQYB4H1hMBANyvvcPx4tvrM659cOXqXNGz9EpcJG+eoSMCAHhKY/PxW3/58u2PvtLa1i56FhcMdMEKbkQAAM/6xwebrr3/Tydb20QP0pO4CAKgIwIAeNya3PxbV/xN9BQ9SeAEoCUCAHjDG59ufeqfH4me4px4DEBPBADwkkdefLfs0Feip+gen6CgJwIAeMmJlrYH/viG6Cm6FxwUIHoECEAAAO95d33e/oO1oqfoRlAAn6mpIwIAeI/D4XzhrfWip+jGIAKgJQIAeNVb67Y5ndK9s3Sg0d6/CG5BAACvqqxr2FN6SPQUXRnuDezgFgQA8LYtBWWiR+jK38/Xx8I20A43OeBt2/ceED1CNwL8eW9g7XCTA95WLuWrAdraO7zzG1mn9vMA1Jib5N5JQAAAbztQbRc9Qjc8FIB+r/vefCmSMEAEAPC2I83HRY/QVXuHw11fyo0bv6+/Fz3oKwIAeNvJFuneGfTYiZMD/Are3PsuZ6AEvUQAAG+T8OMBGo7281Aiw97/JkrQSwQA8LagQOlednukqW8BkHPvfxMl6BlPA9Xdm0/cNWfqGNFT6EXCd16zNx3r5a+0Ti0zyvY/k0HH9jROALqbkpE8b/rYLQVlj/71/TW5+aLH0ULMsCGiR+iqqq6h51+gxvbkQNAFJwCYTCZTdnrS209+//MXfnpZTqbZbBY9juKSYoeJHqGrHgKg5H1nJf+j+oETAE6blJ646ld37C2v/t3Kj/790Zdee2WQbsakxIoeoauDtYe/+ZPKr8jO/0CdTwOcANDV6MTo55ffVPCfR3+w+GJrSJDocRR0fmaq6BG66vIpBVrdQdbqP7YLAoDuxUWE/fquq4vf/s3vll0/Ij5C9DjqsIYMmjB6uOgpuiosq/76f+u5DfX8r+YSEHoSEhRwx1UXLr3ygg+/yH/hrc/W5OY7HNK9l72xXDN7kr+fXH/v7I3N9sZmk65L8GsaXhGS6w8i5GQ2m+dNHztv+tiKGvtL72742/sbau1NoocyqlsunyF6hK7y9lVovvrPpFUGuASEPkiIsj18+8L9b/561a/uuHTGeF8f/vz0zWU5mVmjpLv+c+NrPxQ9gnQ0KSInAPSZn6/PZTmZl+Vk1jcc/deaL19d/cXu4krRQxlAUIDfo9+7UvQUXUX96BLRI0jKOrVM+XMAAUD/hYcNvvv62XdfP7uwvHrVx5v/88nWkso60UPJ69E7rxoZHyl6itNY/S4pfzmIIzzcIC0x+qHbFua/tmLjXx9YdsMcqdacJG5dlHPHVReKnuI0tn/vKXw5iBMA3GnC6OETRg9/9HtXFpZXv/tZ3nuf79y+94DTqfsTh5bMnfrUjxaLnuI0tn9fqXo5iADAI9ISo9MSo++7aX59w9GPv9yzJjf/k80Fhxt7+45jyrBYzA98+9Llt1wqepBTWP39puTlIAIAzwoPG7xk7tQlc6c6HM4dRRX/27b3s+37Nu0sbj7RIno0j0uJi3hh+c3TxqWIHuQUtv/AKXYUIADwEovF3HmBaNkNc9o7HNsKy7/YVZybX5qbX6Leqwoihobed9P8WxeeL89rvtj+7qJSA2T50wmt+PpYpoxJnjImufOHB6rtWwrK8vZV7Ciq2FFUYdwrRWazedrYlFsX5Vxx4YRAfz/R45zG9ncvZRpAACDe8Gjb8Gjb1bMmdf7wYO3hPaWH9pYdKiyvLiyr3neguunYQD+x1qOibNapY1NmT05fMGNclM0qepyu2P6eoEYDCACkEx85ND5y6Nxppz+nzN7YXFpVX1pZX3boq4oa+6H6I1X1DVX1Rxp6/TlWA+TjYwkJCggM8A8JCggPGxw5NDQmfMiI+IgR8ZFjUmLjI4d6Z4x+YPt7jgINIAAwAJs1xGYNyU7v+pftZGub/UizvbHZ3njM3th8uOnYsRMtzcdbjh4/eaKl1Y0D1Kx5yo1fzWvY/p5m9AYQABhYoL9fbERYbESY6EFkxPb3DkM3gFcCAwpi+3uTcV8qTAAA1bD9vc+gDSAAgFLY/qIYsQEEAAA0RQAAdXD3XyzDHQIIAKAItr8MjNUAAgCogO0vDwM1gAAAgKYIAGB43P2XjVEOAQQAMDa2v5wM0QACABgY219m8jeAAACApggAYFTc/Zef5IcAAgBAazVPfiR6BGEIAGBI3P13i87t79EGyHwIIACA8bD93eLMva9nAwgAAJhMJlPNkx/pdjmIAAAGw91/tzjXrvdQA+Q8BBAAANrpecvrcw4gAICRcPd/4Hqz3z3RAAkPAQRAdzO/++tfvPBOQdkh0YMActHhHGAOnH676BkghfSkmKtnTbp69qSR8ZGiZ0H3uPs/cP1Y6+79tjfmJrnxqw0QAUBX41Pjr5mVfdWsiYnRw0TPgrMQgAHq9516N37nCQCMYeyIuHnTx84/b1x2epLFYhY9ju6OnWxJWX6Z6CkMbICXdNzVAAIAg7FZQ+ZOHzN/+rhZk9OtIUGix9FO3eGmF95e/8yep0UPYmCSbP9O8jTAV/QAMAB7Y/PK1bkrV+f6+fqcN37k3GljLpw0ekxKHMcCT/syv/TPb/zvzXXbWtvarVNFT6Mrha+8cQJAP4WFBp+flXrBxFEzJ4xKT4oRPY5SDtUf+deaL19d/cXe8urOn5HwGYQGItXd/06SHAIIANwgPGzwzAmjZk4YdX5WampCpNnMyaA/auyN73yW99a67Z/vKHI4nGf+KwLQbxJufxMBgKqsIYMmpQ3PzkialJ6UnZYYMTRU9ERSczqdu4sr1+Tmr960+8v80i57/2sEoH/k3P4mAgBNJETZstOTstMTJ6YlZiTHhIUGi55ICmWHvvo8r2h93r61mwtr7I09/2K2f78NJACevvQvQwN4EBieVVFjr6ixv/Hp1s4fxoQPyUiOTU+OGZMSm5EcM2p49KBAf7ETesfxk607iiq2FpRvKSj7YndJVV2D6InUp8NLeQeIAMCrDtUfOVR/5OMv93T+0GIxJ8eGpyVGJ8dFJMUMS4oJT4odlhBlC/Az9p9Mh8NZUWsvLKvOL6nML6nKL67ad6Cmw+EQPZdGpL34IxUuAUE6Fos5ZtiQpNjw5NjwxOhhsRFDIodao2yhUTarbUiIj0WuN7A6cvR4Re3hg7WHK2rsFTWHSyrriitqS6rqW9va3fL1uf7TD0bZ/sKvAhn7fhaU5HA4K+saKusaPs8r6vKvLBZzeNjgKJs1aqg1aph12JAQa0jQ4EFB1pCg0JAga3BQaHBg5/8YHBzk6+O2VLy3fsdXjc0NTccajh5vaDpWf6S51t5Ya2+qsTeebG1z1+8CGWhy378TAYCROBzOWntTrb1pp+lgz78yIzlm6z8ectfve8sjLzWfaHHXV4NHyfzAr2zkOk0D7uLs/umUBsP1n74y1gO/wm9fAgA1OdUoAPrCKJf+5UEAoCbWv27Y/v1AAKAmTgDoPT23v4kAQFUEQCvGuvQvDwIASEr4I4RGYeiLP2JvZQIANXEA0ISht79wBABqcvIwMFzRfPubCABUxQlAB1z6HyACADXxILDyuPgzcAQAaiIAamP7uwUBgJqMvv95ClAPFNv+Am9rAgBAI7Jtf7EIANTEs4BUxQO/bkQAoCajXwJCtxS7+CMcAYCaeBDYjSS50832dzsCADURAHfpXLuSNKDf2P7dIgBQE+vfLc7c+2IbYPQCyYkAQE2cAAao5smPvrlzRW1hLv54CAEA0FUPC9f7DWD7ew4BgJo4APSby4XrzQaw/T2KAEBNXALqH5UutbP9XSIAUBMvBOuH3m9/73RCpRrJiQBATRwA+qTbh3xd/l88NIxbvj53/3uDAEBNXALqvX6vWs81gO3vHQQA0NoAV62EV2nY/r1HAKAmDgC9NPB16fYGSBgVVREAqIlLQL0nVQO4+ONNBABq4llAfSJJA9j+XkYAoCYOAH0lvAFsf+8jAFCT0S8BNeYmef83Fd6AfjP09hdyW3ciAFCTwfe/gfWvATzwKwQBAHCakLvSXPwRhQBAVRwB+snLF4LY/gIRAKjJ6I8BiGWUBwPY/gNEAKAm9v8AeacBXPoXiwBATQqcAAQ+OaSTpxvAxR+T6FuZAEBNxt//UvBcA9j+MiAAUBOvBHYXCR8PYPu7CwEA4ILbGzCQJLD93YgAQE0KPAYgFTc2gAd+5UEAoCY19r/wx4HP5JYGcOn/TMJvXwIANXEC8ASx+1ex7S8DAgA1sf4Vw/b3BAIANSlzAhB+laALFrG7yHDLEgCoSZkASMj7DaA6HmIOnH676BkA9MQ6tUz0CN3w2pN5VN3+nAAAuCbDpvgm7+xltr9HEQAA/aTqdtYHAQDQfx5tAIHxNAIAGIAkVwy65aE1rfD2l+fWJAAABsrty1rh7S8VAgAYgzx3G7vlxpWt9vaX6nYkAADcQ+3FrSQCAEAiVMSbCABgGFJdPeiWy/Xd8y9QfvvLdgsSAADu1MMS7/xX5/oFym9/CfFWEIDByPnOEF10eaOIbpd7b36NSmS7+2/iBADAE87c5r25y6/89pcTAQAMRsI7kt3q+YJP73+NGuS81bgEBBiPIa4C4UxyBoATAGA8cm4TnIu0txcBAAxJ2p2CLmS+pQgAAGiKAABGJfNdS3SS/DYiAACgKQIAGJjkdzA1J/+tQwAAY5N/y+jJELcLAQAMzxC7RitGuUUIAABoigAAKjDKXU4dGOi2IACAIgy0dxRmrFuBAADqMNb2UY/hvv8EAAA0RQAApRjuTqgyjPidJwCAaoy4iYzOoN9zAgAoyKD7yKCM+90mAICajLuVjMXQ32cCACjL0LvJEIz+HSYAgMqMvqFkpsD3lgAAilNgT0lIje8qAQDUp8a2kocy308CAGhBmZ0lnErfSQIA6EKlzSWKYt9DX9EDAPCezv1lnVomehDjUWz1d+IEAGhHyV3mUap+xwgAoCNVN5onKPy94hIQoCkuB7mk8OrvxAkA0JryO67fdPjOEABAdzpsur7S5HvCJSAAXA46TZPV34kAADhF8wxotfo7cQkIwFk03IMmXf+rOQEA6Eqro4Ceq78TAQDQPeUzoPPq70QAAPREyQyw+jsRAACufb0xDV0C9n4XBABAHxj0QMDq7xYBANBnRjkQsPd7RgAA9J+cJWDv9xIBAOAGMpSAvd9XBACAO3XZwh7tARt/gAgAAA/65o7udxJY925HAAB4FXtcHrwXEABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABoigAAgKYIAABo6v8Bko2eWTO94jcAAAAASUVORK5CYII=" />
+    <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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" />
+    <title>Load Offer Checker</title>
+    <style>
+      :root{
+        --bg:#f4f6f8;
+        --card:#ffffff;
+        --ink:#14202b;
+        --ink-soft:#44586a;
+        --line:#cfd9e1;
+        --blue:#0b4f8a;
+        --blue-dark:#083a66;
+        --blue-soft:#e3eef7;
+        --green:#177245;
+        --green-bg:#dff3e6;
+        --yellow:#8a6100;
+        --yellow-bg:#fdf0c3;
+        --red:#a31616;
+        --red-bg:#fbe3e1;
+        --orange:#9a4a00;
+        --orange-bg:#fdeeda;
+        --orange-line:#d97706;
+        --radius:14px;
+      }
+      *{ box-sizing:border-box; }
+      html{ -webkit-text-size-adjust:100%; }
+      body{
+        margin:0;
+        background:var(--bg);
+        color:var(--ink);
+        font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size:18px;
+        line-height:1.45;
+      }
+      button, select, input{ font:inherit; }
+      button, [role="button"], select, input:not([type="checkbox"],[type="radio"]){ min-height:52px; }
+      .wrap{ max-width:660px; margin:0 auto; padding:0 14px 40px; }
+
+      /* Live banner */
+      .banner{
+        background:var(--blue-dark);
+        color:#fff;
+        text-align:center;
+        font-weight:700;
+        font-size:17px;
+        letter-spacing:.01em;
+        padding:12px 14px;
+        margin:0 -14px 18px;
+      }
+      h1{ font-size:30px; line-height:1.15; margin:4px 0 4px; letter-spacing:-.01em; }
+      .sub{ color:var(--ink-soft); font-size:17px; margin:0 0 16px; }
+
+      /* Step indicator */
+      .steps{ display:flex; gap:6px; margin:0 0 18px; }
+      .steps span{
+        flex:1; text-align:center; font-size:14px; font-weight:700;
+        padding:9px 4px; border-radius:9px;
+        background:#e6ecf1; color:var(--ink-soft);
+      }
+      .steps span.on{ background:var(--blue); color:#fff; }
+      .steps span.done{ background:var(--blue-soft); color:var(--blue-dark); }
+
+      .card{
+        background:var(--card);
+        border:1px solid var(--line);
+        border-radius:var(--radius);
+        padding:18px 16px;
+        margin-bottom:16px;
+      }
+      h2{ font-size:22px; margin:0 0 6px; }
+      h3{ font-size:19px; margin:0 0 8px; }
+      .hint{ color:var(--ink-soft); font-size:16px; margin:0 0 14px; }
+
+      .or-line{ text-align:center; color:var(--ink-soft); font-size:15px; font-weight:700; margin:2px 0 14px; }
+
+      /* Form */
+      .field{ margin-bottom:16px; }
+      .field label{ display:block; font-weight:700; font-size:18px; margin-bottom:6px; }
+      .field .cap{ font-weight:400; color:var(--ink-soft); font-size:15px; margin-top:5px; }
+      .money{ position:relative; }
+      .money::before{
+        content:"$"; position:absolute; left:16px; top:50%; transform:translateY(-50%);
+        font-size:20px; font-weight:700; color:var(--ink-soft); pointer-events:none; line-height:1; z-index:1;
+      }
+      input[type="number"], input[type="text"], select{
+        width:100%; padding:12px 14px;
+        font-size:22px; font-weight:600;
+        border:2px solid var(--line); border-radius:10px;
+        background:#fff; color:var(--ink);
+      }
+      .money input{ padding-left:44px !important; }
+      input:focus, select:focus{ outline:3px solid #9cc3e5; outline-offset:1px; border-color:var(--blue); }
+      .two{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+      @media (max-width:420px){ .two{ grid-template-columns:1fr 1fr; gap:10px; } }
+      .err{
+        display:none; background:var(--red-bg); color:var(--red);
+        border:1px solid var(--red); border-radius:10px;
+        padding:12px 14px; font-weight:700; margin-bottom:14px;
+      }
+      .err.show{ display:block; }
+
+      .btn{
+        display:block; width:100%;
+        background:var(--blue); color:#fff;
+        border:none; border-radius:12px;
+        font-size:20px; font-weight:800;
+        padding:16px 14px; min-height:60px;
+        cursor:pointer; text-align:center;
+      }
+      .btn:active{ background:var(--blue-dark); }
+      .btn.secondary{
+        background:#fff; color:var(--blue-dark);
+        border:2px solid var(--blue); margin-top:10px;
+      }
+
+      /* Confirm list */
+      .confirm-list{ margin:0 0 18px; }
+      .confirm-list .row{
+        display:flex; justify-content:space-between; align-items:baseline; gap:14px;
+        padding:11px 0; border-bottom:1px solid var(--line);
+      }
+      .confirm-list .row:last-child{ border-bottom:none; }
+      .confirm-list dt{ color:var(--ink-soft); font-size:17px; min-width:0; }
+      .confirm-list dd{ margin:0; font-size:24px; font-weight:800; white-space:normal; text-align:right; min-width:0; overflow-wrap:anywhere; }
+
+      /* Verdict — the call banner leads the screen */
+      .call-banner{
+        border-radius:var(--radius); padding:22px 16px; text-align:center; margin-bottom:16px;
+        border:3px solid transparent;
+      }
+      .call-banner .call-word{ font-size:46px; font-weight:900; letter-spacing:.01em; line-height:1.08; overflow-wrap:anywhere; }
+      .call-banner.cond .call-word{ font-size:32px; line-height:1.15; }
+      .call-banner .call-sub{ font-size:18px; margin-top:8px; font-weight:600; }
+      .call-banner.good{ background:var(--green-bg); border-color:var(--green); color:var(--green); }
+      .call-banner.thin{ background:var(--yellow-bg); border-color:#c79a00; color:var(--yellow); }
+      .call-banner.loser{ background:var(--red-bg); border-color:var(--red); color:var(--red); }
+      .call-banner.cond{ background:var(--orange-bg); border-color:var(--orange-line); color:var(--orange); }
+      @media (max-width:420px){ .call-banner .call-word{ font-size:40px; } .call-banner.cond .call-word{ font-size:28px; } }
+      /* Phone width: every money/verdict line fits — labels and amounts
+         shrink and wrap instead of running off the right edge. */
+      @media (max-width:480px){
+        .money-lines dd{ font-size:21px; }
+        .money-lines .row.keep dd{ font-size:31px; }
+        .money-lines .row.keep dt{ font-size:19px; }
+        #vFirst100{ font-size:18px; }
+        .confirm-list dd{ font-size:21px; }
+        .zone-lines dd{ font-size:18px; }
+        .per-mile{ font-size:20px; }
+      }
+
+      .band{
+        border-radius:var(--radius); padding:18px 16px; text-align:center; margin-bottom:16px;
+        border:2px solid transparent;
+      }
+      .band .word{ font-size:44px; font-weight:900; letter-spacing:.02em; line-height:1.05; overflow-wrap:anywhere; }
+      .band .vs{ font-size:17px; margin-top:6px; font-weight:600; }
+      .band.take{ background:var(--green-bg); border-color:var(--green); color:var(--green); }
+      .band.thin{ background:var(--yellow-bg); border-color:#c79a00; color:var(--yellow); }
+      .band.pass{ background:var(--red-bg); border-color:var(--red); color:var(--red); }
+
+      .money-lines{ margin:0; }
+      .money-lines .row{
+        display:flex; justify-content:space-between; align-items:baseline; gap:14px;
+        padding:12px 0; border-bottom:1px solid var(--line);
+      }
+      .money-lines dt{ font-size:18px; color:var(--ink-soft); min-width:0; }
+      .money-lines dd{ margin:0; font-size:24px; font-weight:800; white-space:normal; text-align:right; min-width:0; overflow-wrap:anywhere; }
+      .money-lines .row.keep{ border-bottom:none; padding-top:16px; }
+      .money-lines .row.keep dt{ font-size:21px; font-weight:800; color:var(--ink); }
+      .money-lines .row.keep dd{ font-size:40px; font-weight:900; }
+      #vFirst100{ font-size:20px; }
+      .per-mile{ text-align:center; font-size:22px; font-weight:800; margin:10px 0 2px; }
+      .per-mile small{ display:block; font-size:15px; font-weight:400; color:var(--ink-soft); margin-top:3px; }
+
+      .zone-note{
+        background:#fff7dd; border:1px solid #c79a00; color:#5f4700;
+        border-radius:10px; padding:10px 12px; font-size:15px; font-weight:700; margin-bottom:14px;
+      }
+      .zone-lines{ margin:0; }
+      .zone-lines .row{
+        display:flex; justify-content:space-between; align-items:baseline; gap:14px;
+        padding:10px 0; border-bottom:1px solid var(--line);
+      }
+      .zone-lines .row:last-child{ border-bottom:none; }
+      .zone-lines dt{ color:var(--ink-soft); font-size:16px; min-width:0; }
+      .zone-lines dd{ margin:0; font-size:20px; font-weight:800; text-align:right; min-width:0; overflow-wrap:anywhere; }
+      .ask{
+        background:var(--red-bg); border:1px solid var(--red); color:var(--red);
+        border-radius:10px; padding:13px 14px; font-weight:800; font-size:18px; margin-top:14px;
+      }
+      .warn{
+        background:var(--red-bg); border:1px solid var(--red); color:var(--red);
+        border-radius:10px; padding:13px 14px; font-weight:800; font-size:18px; margin-top:10px;
+      }
+      .ok-note{
+        background:var(--green-bg); border:1px solid var(--green); color:var(--green);
+        border-radius:10px; padding:13px 14px; font-weight:700; font-size:17px; margin-top:14px;
+      }
+      .case-note{
+        background:var(--blue-soft); border:1px solid var(--blue); color:var(--blue-dark);
+        border-radius:10px; padding:13px 14px; font-size:16px; margin-top:14px;
+      }
+      .day-note{
+        border-radius:10px; padding:13px 14px; font-weight:800; font-size:18px; margin-top:14px;
+        border:1px solid transparent;
+      }
+      .day-note.good{ background:var(--green-bg); border-color:var(--green); color:var(--green); }
+      .day-note.short{ background:var(--yellow-bg); border-color:#c79a00; color:var(--yellow); }
+      .how-note{
+        background:var(--blue-soft); border:2px solid var(--blue); color:var(--ink);
+        border-radius:12px; padding:16px; margin-bottom:18px;
+      }
+      .how-note h2{ font-size:20px; color:var(--blue-dark); margin:0 0 8px; }
+      .how-note p{ margin:0; font-size:17px; line-height:1.5; }
+      .how-note p + p{ margin-top:8px; }
+
+      /* Settings */
+      .settings-grid{ display:grid; grid-template-columns:1fr 1fr; gap:12px 14px; }
+      .settings-grid .field{ margin-bottom:4px; }
+      .settings-grid label{ font-size:16px; }
+      .settings-grid input{ font-size:20px; padding:9px 12px; }
+      .settings-grid .money input{ padding-left:44px !important; }
+      .settings-grid .money::before{ left:14px; font-size:18px; }
+
+      /* Screenshot-first entry */
+      .shot-drop{
+        border:2.5px dashed var(--blue); background:var(--blue-soft);
+        border-radius:14px; padding:22px 16px; text-align:center; cursor:pointer;
+      }
+      .shot-drop:focus{ outline:3px solid #9cc3e5; outline-offset:2px; }
+      .shot-drop .big{ font-size:21px; font-weight:800; color:var(--blue-dark); line-height:1.25; }
+      .shot-drop .small{ font-size:15px; color:var(--ink-soft); margin-top:6px; line-height:1.45; }
+      .shot-drop .cam{
+        display:inline-flex; align-items:center; justify-content:center;
+        width:54px; height:54px; border-radius:50%; background:var(--blue); color:#fff;
+        font-size:26px; margin-bottom:10px;
+      }
+      .shot-preview-wrap{ margin-top:14px; }
+      .shot-preview{
+        width:100%; max-height:520px; object-fit:contain; background:#0e1a24;
+        border-radius:12px; border:1px solid var(--line); display:block; cursor:zoom-in;
+      }
+      .shot-grid{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:14px; align-items:start; }
+      .shot-item{ background:#f7fafc; border:1px solid var(--line); border-radius:12px; padding:8px; }
+      .shot-item-label{ font-size:13px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; color:var(--blue-dark); text-align:center; margin:2px 0 8px; }
+      .shot-item img{ width:100%; height:220px; object-fit:contain; background:#0e1a24; border-radius:8px; display:block; cursor:zoom-in; }
+      .shot-item-actions{ display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-top:8px; }
+      .shot-item-actions button{ min-height:42px; font-size:14px; padding:8px 6px; border-radius:8px; }
+      .shot-add-slot{
+        border:2.5px dashed var(--blue); background:var(--blue-soft); border-radius:12px;
+        min-height:268px; display:flex; flex-direction:column; align-items:center; justify-content:center;
+        text-align:center; padding:16px 12px; cursor:pointer;
+      }
+      .shot-add-slot:focus{ outline:3px solid #9cc3e5; outline-offset:2px; }
+      .shot-add-slot .plus{ font-size:32px; font-weight:900; color:var(--blue); line-height:1; }
+      .shot-add-slot .t{ font-weight:800; color:var(--blue-dark); font-size:16px; margin-top:8px; line-height:1.3; }
+      .shot-add-slot .s{ font-size:13px; color:var(--ink-soft); margin-top:4px; line-height:1.4; }
+      .confirm-shot-grid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+      .confirm-shot-grid figure{ margin:0; }
+      .confirm-shot-grid img{ width:100%; height:200px; max-height:none; object-fit:contain; background:#0e1a24; border-radius:10px; display:block; cursor:zoom-in; }
+      .confirm-shot-grid figcaption{ font-size:13px; font-weight:700; color:var(--ink-soft); text-align:center; margin-top:5px; }
+      @media (max-width:380px){ .shot-item img{ height:170px; } .shot-add-slot{ min-height:218px; } }
+      .shot-actions{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px; }
+      .shot-actions .btn{ min-height:54px; font-size:17px; padding:12px 10px; }
+      .ocr-status{
+        margin-top:12px; border-radius:10px; padding:12px 14px; font-size:16px; line-height:1.45;
+        background:#eef3f7; border:1px solid var(--line); color:var(--ink);
+      }
+      .ocr-status.working{ background:var(--yellow-bg); border-color:#c79a00; }
+      .ocr-status.good{ background:var(--green-bg); border-color:var(--green); color:#0d3d23; }
+      .ocr-status.warn{ background:var(--orange-bg); border-color:var(--orange-line); color:#5c2e00; }
+      .ocr-bar{ height:8px; background:#fff; border:1px solid var(--line); border-radius:99px; overflow:hidden; margin-top:8px; }
+      .ocr-bar i{ display:block; height:100%; width:0%; background:var(--blue); transition:width .2s; }
+      .found-list{ margin:10px 0 0; }
+      .found-list .row{ display:flex; justify-content:space-between; gap:12px; padding:8px 0; border-bottom:1px solid var(--line); }
+      .found-list .row:last-child{ border-bottom:none; }
+      .found-list dt{ color:var(--ink-soft); font-size:16px; min-width:0; }
+      .found-list dd{ margin:0; font-weight:800; font-size:18px; white-space:normal; text-align:right; min-width:0; overflow-wrap:anywhere; }
+      .field.filled input, .field.filled select{ border-color:var(--green); background:#f2fbf5; box-shadow:0 0 0 2px var(--green-bg); }
+      .field.filled label::after{ content:" · from screenshot"; color:var(--green); font-size:13px; font-weight:700; }
+      .confirm-shot{ margin-bottom:16px; }
+      .confirm-shot img{ width:100%; max-height:380px; object-fit:contain; background:#0e1a24; border-radius:10px; display:block; cursor:zoom-in; }
+      .confirm-shot .cap{ font-size:14px; color:var(--ink-soft); margin-top:6px; text-align:center; }
+      .shot-modal{
+        position:fixed; inset:0; background:rgba(8,20,32,.96); z-index:50;
+        display:flex; flex-direction:column; padding:14px;
+        padding-bottom:max(env(safe-area-inset-bottom, 0px), 14px);
+      }
+      .shot-modal img{ flex:1; width:100%; object-fit:contain; min-height:0; }
+      .shot-modal .btn{ flex:none; margin-top:12px; }
+      .settings-grid .full{ grid-column:1 / -1; }
+      .seg{ display:flex; gap:8px; }
+      .seg button{
+        flex:1; min-height:52px; border-radius:10px; cursor:pointer;
+        border:2px solid var(--blue); background:#fff; color:var(--blue-dark);
+        font-weight:800; font-size:18px;
+      }
+      .seg button.on{ background:var(--blue); color:#fff; }
+
+      /* Zone table */
+      table.zones{ width:100%; border-collapse:collapse; font-size:16px; }
+      table.zones th, table.zones td{ text-align:left; padding:9px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+      table.zones th{ font-size:15px; color:var(--ink-soft); }
+      table.zones tr:last-child td{ border-bottom:none; }
+      .footnote{ font-size:15px; color:var(--ink-soft); margin:10px 0 0; }
+
+      footer{ color:var(--ink-soft); font-size:15px; text-align:center; padding:6px 8px 0; }
+      [hidden]{ display:none !important; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="banner">LIVE — EZ Pick Up &amp; Delivery</div>
+
+      <h1>Load Offer Checker</h1>
+      <p class="sub">Screenshot in, verdict out. Add one screenshot — or two if the offer is split — the checker reads them together, you confirm the numbers, it runs the money.</p>
+
+      <div class="steps" aria-hidden="true">
+        <span id="tab1" class="on">1 · Enter offer</span>
+        <span id="tab2">2 · Confirm</span>
+        <span id="tab3">3 · Verdict</span>
+      </div>
+
+      <!-- ============ STEP 1 : ENTER ============ -->
+      <section id="step1">
+        <div class="card" id="shotCard">
+          <h2>Start with a screenshot</h2>
+          <p class="hint">Screenshot the load offer in your load app, then add it here — on the left. If the offer is split across two screenshots, add the second one on the right. The checker reads both together, right on this phone, and fills the form below — you still confirm every number before anything calculates.</p>
+
+          <div class="shot-drop" id="shotDrop" role="button" tabindex="0" aria-label="Add one or two screenshots of the load offer">
+            <div class="cam" aria-hidden="true">▣</div>
+            <div class="big">Tap to add a screenshot<br />of the load offer</div>
+            <div class="small">Pick 1 or 2 from Photos / Files. Some offers are split — if yours is, select both. You can also paste or drag them in on a computer.</div>
+          </div>
+          <input type="file" id="shotFile" accept="image/*" multiple hidden />
+          <input type="file" id="shotFile2" accept="image/*" hidden />
+
+          <div class="shot-preview-wrap" id="shotPreviewWrap" hidden>
+            <div class="shot-grid" id="shotGrid"></div>
+            <div class="shot-actions">
+              <button type="button" class="btn" id="readAgainBtn">Read both again</button>
+              <button type="button" class="btn secondary" id="shotRemoveBtn" style="margin-top:0">Remove all</button>
+            </div>
+            <p class="footnote" style="margin-top:10px">Left is Screenshot 1, right is Screenshot 2. Tap either one to see it full screen. If the offer was split, keep them in order — top / first part on the left, bottom / second part on the right.</p>
+          </div>
+
+          <div class="ocr-status" id="ocrStatus" hidden>
+            <div id="ocrStatusText">Reading your screenshot…</div>
+            <div class="ocr-bar" id="ocrBarWrap" hidden><i id="ocrBar"></i></div>
+            <dl class="found-list" id="foundList" hidden></dl>
+            <button type="button" class="btn" id="useFoundBtn" hidden style="margin-top:12px">Fill the form with these ↓</button>
+            <button type="button" class="btn secondary" id="ocrRetryBtn" hidden style="margin-top:12px">Try reading again</button>
+          </div>
+
+          <p class="footnote">Your screenshots stay on this device — the reading happens in this page, the images aren't uploaded anywhere. If a number won't read clearly, both screenshots stay pinned on the confirm screen so you can check them by eye.</p>
+        </div>
+        <div class="card">
+          <h2>Enter a live offer</h2>
+          <p class="hint">Live offers only — nothing is pre-loaded. Add a screenshot above, or type the numbers from the offer in front of you.</p>
+          <div class="or-line">— TYPE IN A NEW OFFER —</div>
+          <p class="hint" id="formIntro" style="text-align:left">If you added screenshot(s) above, the numbers they read land here — check them, fix anything that's off, then tap Check.</p>
+
+          <div class="err" id="formErr" role="alert"></div>
+
+          <form id="offerForm" novalidate>
+            <div class="field">
+              <label for="fLinehaul">Linehaul $</label>
+              <div class="money"><input type="number" id="fLinehaul" inputmode="decimal" step="0.01" min="0" placeholder="0.00" /></div>
+            </div>
+            <div class="field">
+              <label for="fFsc">Fuel surcharge $</label>
+              <div class="money"><input type="number" id="fFsc" inputmode="decimal" step="0.01" min="0" placeholder="0.00" /></div>
+            </div>
+            <div class="field">
+              <label for="fAcc">Accessorials $</label>
+              <div class="money"><input type="number" id="fAcc" inputmode="decimal" step="0.01" min="0" value="0" /></div>
+            </div>
+            <div class="two">
+              <div class="field">
+                <label for="fDeadhead">Deadhead miles</label>
+                <input type="number" id="fDeadhead" inputmode="numeric" step="1" min="0" placeholder="0" />
+              </div>
+              <div class="field">
+                <label for="fLoaded">Loaded miles</label>
+                <input type="number" id="fLoaded" inputmode="numeric" step="1" min="0" placeholder="0" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="fDiesel">Diesel price $/gal</label>
+              <div class="money"><input type="text" id="fDiesel" inputmode="decimal" autocomplete="off" placeholder="0.00" /></div>
+              <div class="cap">Type the pump price for THIS load — you confirm it every time; it is never pre-filled. Recent TA/Petro reference: $4.90/gal (Petro Atlanta, Dec 10) — reference only, not filled in for you.</div>
+            </div>
+            <div class="two">
+              <div class="field">
+                <label for="fPickup">Pickup state</label>
+                <select id="fPickup"></select>
+              </div>
+              <div class="field">
+                <label for="fDelivery">Delivery state</label>
+                <select id="fDelivery"></select>
+              </div>
+            </div>
+            <button type="submit" class="btn">Check these numbers →</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- ============ STEP 2 : CONFIRM ============ -->
+      <section id="step2" hidden>
+        <div class="card">
+          <h2>Read them back</h2>
+          <p class="hint">Nothing is figured until you say these numbers are right. If you came in from screenshot(s), check each number against them below — left is #1, right is #2 — a wrong number in means a wrong answer out.</p>
+          <div class="confirm-shot" id="confirmShotWrap" hidden>
+            <div class="confirm-shot-grid" id="confirmShotGrid"></div>
+            <div class="cap">Your screenshot(s) — left is #1, right is #2 if the offer was split. Tap either to see it full screen while you check.</div>
+          </div>
+          <div class="warn" id="milesWarn" hidden></div>
+          <div class="warn" id="dieselWarn" hidden></div>
+          <div class="warn" id="fuelWarn" hidden></div>
+          <dl class="confirm-list" id="confirmList"></dl>
+          <button type="button" class="btn" id="runBtn">These numbers are right — run it</button>
+          <button type="button" class="btn secondary" id="fixBtn">Fix a number</button>
+        </div>
+      </section>
+
+      <!-- ============ STEP 3 : VERDICT ============ -->
+      <section id="step3" hidden>
+        <div class="call-banner" id="callBanner">
+          <div class="call-word" id="callWord">—</div>
+          <div class="call-sub" id="callSub"></div>
+        </div>
+
+        <div class="band" id="verdictBand">
+          <div class="word" id="verdictWord">—</div>
+          <div class="vs" id="verdictVs"></div>
+        </div>
+
+        <div class="card">
+          <h2>The money</h2>
+          <dl class="money-lines">
+            <div class="row"><dt>All-in pay (per total mile)</dt><dd id="vAllIn">—</dd></div>
+            <div class="row"><dt>Bob's floor for these miles</dt><dd id="vFloorTotal">—</dd></div>
+            <div class="row"><dt>Your take</dt><dd id="vTake">—</dd></div>
+            <div class="row"><dt>Fuel</dt><dd id="vFuel">—</dd></div>
+            <div class="row"><dt id="vFirst100Label">First 100 deadhead miles</dt><dd id="vFirst100">—</dd></div>
+            <div class="row keep"><dt>You keep</dt><dd id="vKeep">—</dd></div>
+          </dl>
+          <p class="per-mile" id="vPerMile">—</p>
+          <div id="dayNote"></div>
+          <div id="caseNote"></div>
+        </div>
+
+        <div class="card">
+          <h2>Fuel check — TA base</h2>
+          <p class="hint">TA / Petro is the base price we watch for the area we're in and picking up in. Sheetz counts only when there's one nearby. Prices are the ones entered in Settings — change them to the postings where you are.</p>
+          <dl class="zone-lines" id="fuelList"></dl>
+          <div class="case-note">Fuel at TA and Petro is bought through Mudflap, and that saves more — but the Mudflap cut is only known when the fuel is actually pumped, so it is never counted in the numbers above. Whatever it turns out to be is extra.</div>
+        </div>
+
+        <div class="card">
+          <h2>Zone check — where it drops you</h2>
+          <div class="zone-note">Zone check: the rates used here come from Settings — keep them on Bob's current chart before relying on this check.</div>
+          <dl class="zone-lines">
+            <div class="row"><dt>Delivery zone</dt><dd id="zName">—</dd></div>
+            <div class="row"><dt>This load pays (all-in, per loaded mile)</dt><dd id="zPay">—</dd></div>
+            <div class="row"><dt>Bob's minimum for this zone</dt><dd id="zMin">—</dd></div>
+            <div class="row"><dt>Cost to get back out of the zone</dt><dd id="zEscape">—</dd></div>
+          </dl>
+          <div id="zoneExtra"></div>
+        </div>
+
+        <div class="card">
+          <h3>How it figures</h3>
+          <dl class="zone-lines" id="figuringList"></dl>
+        </div>
+
+        <button type="button" class="btn" id="againBtn">Check another offer</button>
+      </section>
+
+      <!-- ============ SETTINGS ============ -->
+      <section class="card" id="settingsCard">
+        <h2>Settings</h2>
+        <p class="hint">Pre-filled with Michael's numbers. Change one and a verdict on screen re-runs itself.</p>
+        <div class="settings-grid">
+          <div class="field">
+            <label for="sDriver">Driver split %</label>
+            <input type="number" id="sDriver" inputmode="decimal" step="1" min="0" max="100" value="60" />
+          </div>
+          <div class="field">
+            <label for="sCompany">Company split %</label>
+            <input type="number" id="sCompany" inputmode="decimal" step="1" min="0" max="100" value="40" />
+          </div>
+          <div class="field">
+            <label for="sLhPct">Load One linehaul %</label>
+            <input type="number" id="sLhPct" inputmode="decimal" step="1" min="0" max="100" value="70" />
+          </div>
+          <div class="field">
+            <label for="sFscPct">Fuel surcharge %</label>
+            <input type="number" id="sFscPct" inputmode="decimal" step="1" min="0" max="100" value="100" />
+          </div>
+          <div class="field">
+            <label for="sAccPct">Accessorial %</label>
+            <input type="number" id="sAccPct" inputmode="decimal" step="1" min="0" max="100" value="70" />
+          </div>
+          <div class="field">
+            <label for="sMpg">Truck mpg</label>
+            <input type="number" id="sMpg" inputmode="decimal" step="0.1" min="0.1" value="6.5" />
+          </div>
+          <div class="field full">
+            <label for="sFloor">Bob's floor — all-in $ per total mile</label>
+            <div class="money"><input type="number" id="sFloor" inputmode="decimal" step="0.01" min="0" value="1.60" /></div>
+            <div class="cap">The takeable-or-loser line, set by Bob on Dec 10. All-in pay (linehaul + surcharge + accessorials) divided by ALL miles — deadhead + loaded. At or above the floor: TAKEABLE. Under it: LOSER, and the verdict shows the shortfall. A load above the floor but under the rate-chart target (like $1.87–$1.90) is still taken as-is.</div>
+          </div>
+          <div class="field">
+            <label for="sDay">Day standard — net $</label>
+            <div class="money"><input type="number" id="sDay" inputmode="decimal" step="10" min="0" value="200" /></div>
+            <div class="cap">What a day should net. Shown on every verdict next to what you keep.</div>
+          </div>
+          <div class="field">
+            <label for="sLine">Your line — $ kept per total mile</label>
+            <div class="money"><input type="number" id="sLine" inputmode="decimal" step="0.05" min="0" value="0.50" /></div>
+            <div class="cap">Your own keep line, kept as a secondary check under Bob's floor.</div>
+          </div>
+          <div class="field">
+            <label for="sTaDiesel">TA / Petro diesel $/gal</label>
+            <div class="money"><input type="text" id="sTaDiesel" inputmode="decimal" autocomplete="off" value="4.90" /></div>
+            <div class="cap">Recent TA/Petro reference: $4.90/gal (Petro Atlanta, Dec 10). Update it to the TA/Petro posting for the area you're in and picking up in — the per-load diesel price above is the one the verdict runs on.</div>
+          </div>
+          <div class="field">
+            <label for="sSheetzDiesel">Sheetz diesel $/gal</label>
+            <div class="money"><input type="text" id="sSheetzDiesel" inputmode="decimal" autocomplete="off" placeholder="—" /></div>
+            <div class="cap">Only matters when a Sheetz is nearby — set that below.</div>
+          </div>
+          <div class="field full">
+            <label>Sheetz nearby (this load)</label>
+            <div class="seg" role="group" aria-label="Sheetz nearby">
+              <button type="button" id="segSheetzNo" class="on">No</button>
+              <button type="button" id="segSheetzYes">Yes</button>
+            </div>
+          </div>
+          <div class="field full">
+            <label>First 100 deadhead miles paid by</label>
+            <div class="seg" role="group" aria-label="First 100 deadhead miles paid by">
+              <button type="button" id="segDriver" class="on">Driver</button>
+              <button type="button" id="segOwner">Owner</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="sBase">Bob's base rate $</label>
+            <input type="number" id="sBase" inputmode="decimal" step="0.05" min="0" value="1.50" />
+          </div>
+          <div class="field">
+            <label for="sStep">Zone step $</label>
+            <input type="number" id="sStep" inputmode="decimal" step="0.05" min="0" value="0.20" />
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ZONE TABLE ============ -->
+      <section class="card">
+        <h2>Bob's zones</h2>
+        <div class="zone-note">Zone rates come from Settings — keep them on Bob's current chart.</div>
+        <table class="zones">
+          <thead><tr><th>Zone</th><th>Delivery states</th><th>Deadhead allowed</th><th>Min. $/mi</th></tr></thead>
+          <tbody id="zoneTableBody"></tbody>
+        </table>
+        <p class="footnote">El Paso and Laredo, TX are Zone 3 in Bob's table; the rest of Texas is Zone 4. Florida, Mississippi, Minnesota, Oklahoma, and the Dakotas are in no zone — Load One freight is thin there.</p>
+        <p class="footnote">Bob's rule: each zone step out adds the zone step set in Settings to your minimum per mile — that premium is the money to deadhead back out of a bad zone.</p>
+      </section>
+
+      <footer>Fuel prices and zone rates are the ones entered in Settings — keep the zone rates on Bob's current chart. TA/Petro is the fuel base, and Mudflap savings at TA/Petro show only at the pump.</footer>
+    </div>
+
+    <div class="shot-modal" id="shotModal" hidden role="dialog" aria-label="Screenshot full screen">
+      <img id="shotModalImg" alt="Your load offer screenshot, full screen" />
+      <button type="button" class="btn" id="shotModalClose">Close — back to the checker</button>
+    </div>
+
+    <script>
+      (function(){
+        "use strict";
+
+        /* ---------- helpers ---------- */
+        function round2(x){ // half-up, away from zero, to cents
+          return (Math.sign(x) * Math.round(Math.abs(x) * 100)) / 100;
+        }
+        function fmt(v){
+          var neg = v < 0;
+          var s = Math.abs(round2(v)).toLocaleString("en-US",{minimumFractionDigits:2, maximumFractionDigits:2});
+          return (neg ? "-$" : "$") + s;
+        }
+        function fmtPlain(v){ // for per-mile figures already as $X.XX
+          return fmt(v);
+        }
+        function num(id){
+          var v = parseFloat(document.getElementById(id).value);
+          return isNaN(v) ? NaN : v;
+        }
+        /* ---------- diesel price parsing ----------
+           A diesel price is a DECIMAL dollar amount: "4.70" is $4.70,
+           never 470. The fields are plain text so the exact characters
+           typed reach this parser untouched (a number input can hand
+           back a value with the decimal point stripped, which is how
+           $4.70 once became $470 and fuel printed as -$28,344.62).
+           If a bare integer in the hundreds or thousands shows up
+           anyway — 470, 4709 — the point was lost upstream, so it is
+           restored: 470 → 4.70, 4709 → 4.709. */
+        var DIESEL_MIN = 2.00, DIESEL_MAX = 8.00;
+        function parseDieselValue(raw){
+          if(raw == null) return NaN;
+          var t = String(raw).replace(/[$,\s]/g, "");
+          var m = t.match(/\d+(?:\.\d+)?/);
+          if(!m) return NaN;
+          var tok = m[0];
+          if(tok.indexOf(".") !== -1){
+            var v = parseFloat(tok);
+            return isNaN(v) ? NaN : v;
+          }
+          var n = parseInt(tok, 10);
+          if(isNaN(n)) return NaN;
+          if(n >= 200 && n <= 899) return n / 100;    // 470 → $4.70
+          if(n >= 2000 && n <= 8999) return n / 1000; // 4709 → $4.709
+          return n;
+        }
+        function parseDiesel(id){
+          var el = document.getElementById(id);
+          return el ? parseDieselValue(el.value) : NaN;
+        }
+        function dieselInRange(v){
+          return !isNaN(v) && v >= DIESEL_MIN && v <= DIESEL_MAX;
+        }
+        function $(id){ return document.getElementById(id); }
+
+        /* ---------- states ---------- */
+        var STATES = ["AL","AK","AZ","AR","CA","CO","CT","DE","DC","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT","VT","VA","WA","WV","WI","WY"];
+        function fillStates(sel, chosen){
+          sel.innerHTML = "";
+          STATES.forEach(function(st){
+            var o = document.createElement("option");
+            o.value = st; o.textContent = st;
+            if(st === chosen) o.selected = true;
+            sel.appendChild(o);
+          });
+        }
+        fillStates($("fPickup"), "OH");
+        fillStates($("fDelivery"), "OH");
+
+        /* ---------- zones (Bob's Freight Lanes — rates set in Settings) ---------- */
+        var ZONES = [
+          { n:1, states:["OH","MI","IN","IL"], factor:0 },
+          { n:2, states:["WI","IA","KY","TN"], factor:200 },
+          { n:3, states:["AR","GA","SC","NC","VA","WV","PA","NY"], factor:300 },
+          { n:4, states:["AL","LA","TX","MO","KS","CO","NM","AZ"], factor:400 },
+          { n:5, states:["ME","NH","VT","MA","RI","CT","NJ","DE","MD","CA","OR","WA","NV","ID","MT","WY","NE","UT"], factor:500 }
+        ];
+        var NO_ZONE = ["FL","MS","MN","OK","ND","SD"];
+        function zoneFor(state){
+          for(var i=0;i<ZONES.length;i++){
+            if(ZONES[i].states.indexOf(state) !== -1) return { zone:ZONES[i].n, factor:ZONES[i].factor, effN:ZONES[i].n, noZone:false };
+          }
+          if(NO_ZONE.indexOf(state) !== -1) return { zone:null, factor:500, effN:5, noZone:true };
+          return { zone:null, factor:500, effN:5, noZone:true }; // any state not listed (AK, HI, DC): treat like Zone 5 or worse
+        }
+
+        var currentCase = null;   // always null now — live offers only, no preset cases
+        var confirmed = null;     // the confirmed offer data; nothing computes before this is set by the confirm tap
+
+        /* ---------- settings ---------- */
+        var first100Payer = "Driver"; // default
+        var sheetzNearby = false; // default — Sheetz only counts when one is near the load
+        function settings(){
+          var company = num("sCompany"); if(isNaN(company)) company = 40;
+          var lhPct = num("sLhPct"); if(isNaN(lhPct)) lhPct = 70;
+          var fscPct = num("sFscPct"); if(isNaN(fscPct)) fscPct = 100;
+          var accPct = num("sAccPct"); if(isNaN(accPct)) accPct = 70;
+          var mpg = num("sMpg"); if(isNaN(mpg) || mpg <= 0) mpg = 6.5;
+          var line = num("sLine"); if(isNaN(line)) line = 0.50;
+          var floor = num("sFloor"); if(isNaN(floor) || floor < 0) floor = 1.60;
+          var day = num("sDay"); if(isNaN(day) || day < 0) day = 200;
+          var taDiesel = parseDiesel("sTaDiesel"); if(!dieselInRange(taDiesel)) taDiesel = NaN;
+          var sheetzDiesel = parseDiesel("sSheetzDiesel"); if(!dieselInRange(sheetzDiesel)) sheetzDiesel = NaN;
+          var base = num("sBase"); if(isNaN(base)) base = 1.50;
+          var step = num("sStep"); if(isNaN(step)) step = 0.20;
+          return { company:company, lhPct:lhPct, fscPct:fscPct, accPct:accPct, mpg:mpg, line:line, floor:floor, day:day,
+                   taDiesel:taDiesel, sheetzDiesel:sheetzDiesel, sheetzNearby:sheetzNearby, base:base, step:step, payer:first100Payer };
+        }
+
+        /* ---------- zone table render ---------- */
+        function renderZoneTable(){
+          var s = settings();
+          var body = $("zoneTableBody");
+          body.innerHTML = "";
+          ZONES.forEach(function(z){
+            var rate = s.base + s.step * (z.n - 1);
+            var tr = document.createElement("tr");
+            tr.innerHTML = "<td><strong>Zone " + z.n + "</strong></td><td>" + z.states.join(", ") + "</td><td>" + z.factor + " mi</td><td>" + fmt(rate) + "</td>";
+            body.appendChild(tr);
+          });
+          var tr = document.createElement("tr");
+          var nzRate = s.base + s.step * 4;
+          tr.innerHTML = "<td><strong>No zone</strong></td><td>" + NO_ZONE.join(", ") + "</td><td>500 mi</td><td>" + fmt(nzRate) + " (as Zone 5)</td>";
+          body.appendChild(tr);
+        }
+        renderZoneTable();
+
+        /* ---------- step navigation ---------- */
+        var currentStep = 1;
+        function showStep(n){
+          currentStep = n;
+          $("step1").hidden = n !== 1;
+          $("step2").hidden = n !== 2;
+          $("step3").hidden = n !== 3;
+          $("tab1").className = n === 1 ? "on" : "done";
+          $("tab2").className = n === 2 ? "on" : (n === 3 ? "done" : "");
+          $("tab3").className = n === 3 ? "on" : "";
+          window.scrollTo(0,0);
+        }
+
+        /* ---------- form ---------- */
+        function readForm(){
+          return {
+            linehaul: num("fLinehaul"),
+            fsc: num("fFsc"),
+            acc: num("fAcc"),
+            deadhead: num("fDeadhead"),
+            loaded: num("fLoaded"),
+            diesel: parseDiesel("fDiesel"),
+            pickup: $("fPickup").value,
+            delivery: $("fDelivery").value
+          };
+        }
+        function validate(d){
+          if(isNaN(d.linehaul) || d.linehaul < 0) return "Enter the linehaul $.";
+          if(isNaN(d.fsc) || d.fsc < 0) return "Enter the fuel surcharge $ (0 if there is none).";
+          if(isNaN(d.acc) || d.acc < 0) return "Accessorials needs a number — 0 is fine.";
+          if(isNaN(d.deadhead) || d.deadhead < 0) return "Enter the deadhead miles.";
+          if(isNaN(d.loaded) || d.loaded <= 0) return "Enter the loaded miles — a load has to go somewhere.";
+          if(isNaN(d.diesel) || d.diesel <= 0) return "Enter the diesel price $/gal.";
+          return "";
+        }
+        /* Sanity guard: fuel costing more than the driver's whole take
+           means a number is wrong (a diesel price read as 470 instead of
+           4.70 does exactly this). No verdict may ride on it. */
+        function fuelExceedsTake(d){
+          if(!d || isNaN(d.diesel) || isNaN(d.linehaul) || isNaN(d.fsc)) return null;
+          var r = compute(d);
+          return (r.fuel > r.take) ? r : null;
+        }
+        function showConfirm(d){
+          var total = d.deadhead + d.loaded;
+          var s0 = settings();
+          var allIn = total > 0 ? (d.linehaul + d.fsc + d.acc) / total : 0;
+          var rows = [
+            ["Linehaul", fmt(d.linehaul)],
+            ["Fuel surcharge", fmt(d.fsc)],
+            ["Accessorials", fmt(d.acc)],
+            ["All-in pay", fmt(d.linehaul + d.fsc + d.acc)],
+            ["Deadhead miles", String(d.deadhead)],
+            ["Loaded miles", String(d.loaded)],
+            ["Total miles", String(total)],
+            ["All-in per total mile", fmt(allIn) + " /mi"],
+            ["Bob's floor for these miles", fmt(s0.floor * total) + " (" + fmt(s0.floor) + "/mi)"],
+            ["Diesel price", fmt(d.diesel) + " /gal"],
+            ["Pickup", d.pickup],
+            ["Delivery", d.delivery]
+          ];
+          var dl = $("confirmList");
+          dl.innerHTML = "";
+          rows.forEach(function(r){
+            var div = document.createElement("div");
+            div.className = "row";
+            div.innerHTML = "<dt></dt><dd></dd>";
+            div.querySelector("dt").textContent = r[0];
+            div.querySelector("dd").textContent = r[1];
+            dl.appendChild(div);
+          });
+          var mw = $("milesWarn");
+          var cc0 = milesCrossCheck(d.linehaul + d.fsc + d.acc, d.deadhead, d.loaded, shotPrintedAllRpm);
+          if(cc0 && cc0.suspect){
+            mw.hidden = false;
+            mw.textContent = "Check the miles before you run this. The screenshot prints " + fmt(cc0.printed) + " all-in per mile, but " + d.deadhead + " deadhead + " + d.loaded + " loaded miles works out to " + fmt(cc0.implied) + " per mile — those don't line up, so a miles number is wrong. Tap “Fix a number,” correct the miles against the screenshot, and check again. If you've checked the miles by eye and they're right, the printed rate was misread — tap Run anyway on the next screen and it will go through.";
+          } else { mw.hidden = true; mw.textContent = ""; }
+          var dw = $("dieselWarn");
+          if(!dieselInRange(d.diesel)){
+            dw.hidden = false;
+            dw.textContent = "Check the diesel price before this runs: " + fmt(d.diesel) + "/gal is outside the normal $2.00–$8.00 a gallon. If the pump price was $4.70, the field has to read 4.70 — a price read as 470 makes the fuel cost explode into the tens of thousands. Tap “Fix a number,” correct the diesel price, and check again. No verdict runs on a price outside that range.";
+          } else { dw.hidden = true; dw.textContent = ""; }
+          var fw = $("fuelWarn");
+          var fb = fuelExceedsTake(d);
+          if(fb){
+            fw.hidden = false;
+            fw.textContent = "Check the fuel price: at " + fmt(d.diesel) + "/gal, the fuel for this load comes to " + fmt(fb.fuel) + " — more than your whole take of " + fmt(fb.take) + ". That can't be right, and a misread diesel price does exactly this. No verdict until the fuel price is fixed.";
+          } else { fw.hidden = true; fw.textContent = ""; }
+          showStep(2);
+        }
+
+        $("offerForm").addEventListener("submit", function(e){
+          e.preventDefault();
+          var d = readForm();
+          var err = validate(d);
+          var box = $("formErr");
+          if(err){ box.textContent = err; box.classList.add("show"); return; }
+          box.classList.remove("show");
+          pending = d;
+          showConfirm(d);
+        });
+
+        var pending = null;
+
+        $("fixBtn").addEventListener("click", function(){ showStep(1); });
+        $("againBtn").addEventListener("click", function(){
+          confirmed = null; pending = null; currentCase = null;
+          showStep(1);
+        });
+
+        /* ---------- the math (runs ONLY from the confirm tap, or a settings change while a verdict is on screen) ---------- */
+        function compute(d){
+          var s = settings();
+          var lhPool = (s.lhPct/100) * d.linehaul;
+          var fscPool = (s.fscPct/100) * d.fsc;
+          var accPool = (s.accPct/100) * d.acc;
+          var pool = round2(lhPool + fscPool + accPool);
+          var share = round2((s.company/100) * (lhPool + accPool));
+          var take = round2(pool - share);
+          var totalMiles = d.deadhead + d.loaded;
+          var fuel = round2((totalMiles / s.mpg) * d.diesel);
+          var first100 = round2((Math.min(d.deadhead, 100) / s.mpg) * d.diesel);
+          var keep = s.payer === "Owner" ? round2(take - fuel + first100) : round2(take - fuel);
+          var perMile = totalMiles > 0 ? keep / totalMiles : 0;
+          var z = zoneFor(d.delivery);
+          var minRate = s.base + s.step * (z.effN - 1);
+          var totalPay = round2(d.linehaul + d.fsc + d.acc);
+          var payPerLoaded = d.loaded > 0 ? totalPay / d.loaded : 0;
+          var escape = round2((z.factor / s.mpg) * d.diesel);
+          /* Bob's floor: all-in pay over ALL miles (deadhead + loaded) */
+          var allInPerMile = totalMiles > 0 ? totalPay / totalMiles : 0;
+          var floorTotal = round2(s.floor * totalMiles);
+          var floorDelta = round2(totalPay - floorTotal); // + = over the floor, − = shortfall
+          var takeable = allInPerMile >= s.floor;
+          /* Fuel check: gallons for this load, cost at the TA base, Sheetz when nearby */
+          var gallons = s.mpg > 0 ? totalMiles / s.mpg : 0;
+          var taFuel = isNaN(s.taDiesel) ? NaN : round2(gallons * s.taDiesel);
+          var keepAtTa = isNaN(taFuel) ? NaN : (s.payer === "Owner" ? round2(take - taFuel + first100) : round2(take - taFuel));
+          var sheetzFuel = (s.sheetzNearby && !isNaN(s.sheetzDiesel)) ? round2(gallons * s.sheetzDiesel) : NaN;
+          var sheetzSave = (!isNaN(sheetzFuel) && !isNaN(taFuel)) ? round2(taFuel - sheetzFuel) : NaN;
+          var verdict, cls;
+          if(takeable){ verdict = "TAKEABLE"; cls = "take"; }
+          else if(allInPerMile >= s.floor - 0.10){ verdict = "LOSER"; cls = "thin"; }
+          else { verdict = "LOSER"; cls = "pass"; }
+          return { s:s, pool:pool, share:share, take:take, totalMiles:totalMiles, fuel:fuel, first100:first100,
+                   keep:keep, perMile:perMile, zone:z, minRate:minRate, payPerLoaded:payPerLoaded,
+                   escape:escape, verdict:verdict, cls:cls, totalPay:totalPay, allInPerMile:allInPerMile,
+                   floorTotal:floorTotal, floorDelta:floorDelta, takeable:takeable,
+                   gallons:gallons, taFuel:taFuel, keepAtTa:keepAtTa, sheetzFuel:sheetzFuel, sheetzSave:sheetzSave };
+        }
+        function renderVerdict(){
+          if(!confirmed) return;
+          var d = confirmed;
+          var r = compute(d);
+          /* Backstop: if a settings change pushes the fuel cost over the
+             take (or the diesel price leaves the sane range), the verdict
+             comes down and the confirm screen flags it instead — the page
+             never prints a nonsense keep. */
+          if(!dieselInRange(d.diesel) || r.fuel > r.take){
+            pending = d;
+            showConfirm(d);
+            return;
+          }
+
+          /* The call banner — the verdict of record. Primary call is Bob's floor:
+             all-in $ per total mile at or above the floor → TAKEABLE; under it →
+             LOSER, with the shortfall shown. Zone condition:
+             dropping in Zone 2–5 or a no-zone state under Bob's zone minimum
+             makes a takeable load conditional on the escape money. Escape cost
+             above what you keep → LOSER regardless. */
+          var zoneShort = (r.zone.noZone || r.zone.effN >= 2) && r.payPerLoaded < r.minRate;
+          var escapeKills = r.zone.factor > 0 && r.escape > r.keep;
+          var banner = $("callBanner"), callWord, callSub, callCls;
+          if(escapeKills){
+            callCls = "loser";
+            callWord = "LOSER — DECLINE";
+            callSub = "Getting out costs more than this load pays you.";
+          } else if(zoneShort && r.takeable){
+            callCls = "cond";
+            callWord = "ONLY IF THEY ADD " + fmt(r.escape) + " — OTHERWISE DECLINE";
+            callSub = r.zone.noZone
+              ? "That extra " + fmt(r.escape) + " covers getting out of this delivery — Load One freight is thin here. If they won't pay it, the answer is no."
+              : "That extra " + fmt(r.escape) + " covers getting out of Zone " + r.zone.zone + ". If they won't pay it, the answer is no.";
+          } else if(r.takeable){
+            callCls = "good";
+            callWord = "TAKEABLE — TAKE IT";
+            callSub = fmt(r.allInPerMile) + " all-in per mile clears Bob's " + fmt(r.s.floor) + " floor by " + fmt(r.allInPerMile - r.s.floor) + " a mile. Take it as-is.";
+          } else {
+            callCls = "loser";
+            callWord = "LOSER — DECLINE";
+            callSub = fmt(r.allInPerMile) + " all-in per mile is " + fmt(r.s.floor - r.allInPerMile) + " under Bob's " + fmt(r.s.floor) + " floor — it needs " + fmt(-r.floorDelta) + " more to reach the floor.";
+          }
+          banner.className = "call-banner " + callCls;
+          $("callWord").textContent = callWord;
+          $("callSub").textContent = callSub;
+
+          /* Verdict band — the floor comparison, in one line */
+          var band = $("verdictBand");
+          band.className = "band " + r.cls;
+          $("verdictWord").textContent = r.verdict;
+          $("verdictVs").textContent = r.takeable
+            ? "All-in " + fmt(r.allInPerMile) + " per total mile vs Bob's floor " + fmt(r.s.floor) + " — " + fmt(r.floorDelta) + " over the floor on " + r.totalMiles + " miles."
+            : "All-in " + fmt(r.allInPerMile) + " per total mile vs Bob's floor " + fmt(r.s.floor) + " — short " + fmt(-r.floorDelta) + " on " + r.totalMiles + " miles. That's the gap to the floor.";
+
+          /* Money, in order */
+          $("vAllIn").textContent = fmt(r.allInPerMile) + " /mi";
+          $("vFloorTotal").textContent = fmt(r.floorTotal) + " (" + fmt(r.s.floor) + " × " + r.totalMiles + " mi)";
+          $("vTake").textContent = fmt(r.take);
+          $("vFuel").textContent = fmt(-r.fuel);
+          $("vFirst100Label").textContent = "First 100 deadhead miles";
+          $("vFirst100").textContent = fmt(r.first100) + (r.s.payer === "Owner" ? " — on the company" : " — on you");
+          $("vKeep").textContent = fmt(r.keep);
+          $("vPerMile").innerHTML = "";
+          $("vPerMile").appendChild(document.createTextNode("That's " + fmtPlain(r.perMile) + " per mile"));
+          var small = document.createElement("small");
+          small.textContent = "kept, over all " + r.totalMiles + " miles (deadhead + loaded)";
+          $("vPerMile").appendChild(small);
+
+          /* Day standard — its own comparison, separate from the floor call */
+          var dayBox = $("dayNote");
+          dayBox.innerHTML = "";
+          var dayDiv = document.createElement("div");
+          var dayDiff = round2(r.keep - r.s.day);
+          if(dayDiff >= 0){
+            dayDiv.className = "day-note good";
+            dayDiv.textContent = "Net " + fmt(r.keep) + " clears your " + fmt(r.s.day) + " day standard by " + fmt(dayDiff) + ".";
+          } else {
+            dayDiv.className = "day-note short";
+            dayDiv.textContent = "Net " + fmt(r.keep) + " — " + fmt(-dayDiff) + " short of your " + fmt(r.s.day) + " day standard. This load needs a strong next one to make the day.";
+          }
+          dayBox.appendChild(dayDiv);
+
+          /* Fuel check — TA base, Sheetz when nearby, Mudflap never counted */
+          var fuelDl = $("fuelList");
+          fuelDl.innerHTML = "";
+          var fuelRows = [
+            ["Gallons for this load", r.gallons.toFixed(1) + " gal (" + r.totalMiles + " mi at " + r.s.mpg + " mpg)"],
+            ["TA / Petro base — pickup area", isNaN(r.s.taDiesel) ? "No price entered (Settings)" : fmt(r.s.taDiesel) + " /gal"],
+            ["Fuel cost at the TA base", isNaN(r.taFuel) ? "—" : fmt(r.taFuel)],
+            ["You keep at the TA base price", isNaN(r.keepAtTa) ? "—" : fmt(r.keepAtTa)]
+          ];
+          if(r.s.sheetzNearby){
+            if(isNaN(r.s.sheetzDiesel)){
+              fuelRows.push(["Sheetz", "Nearby — enter its price in Settings to compare"]);
+            } else {
+              fuelRows.push(["Sheetz (nearby)", fmt(r.s.sheetzDiesel) + " /gal"]);
+              fuelRows.push(["Fuel cost at Sheetz", fmt(r.sheetzFuel)]);
+              if(!isNaN(r.sheetzSave)){
+                fuelRows.push([r.sheetzSave >= 0 ? "Sheetz saving vs the TA base" : "Sheetz vs the TA base", r.sheetzSave >= 0 ? fmt(r.sheetzSave) + " saved on this load" : fmt(-r.sheetzSave) + " more than the TA base"]);
+              }
+            }
+          } else {
+            fuelRows.push(["Sheetz", "Not nearby for this load — TA base rules"]);
+          }
+          fuelRows.push(["Mudflap discount at TA/Petro", "Extra — known only at the pump, not counted"]);
+          fuelRows.forEach(function(row){
+            var div = document.createElement("div");
+            div.className = "row";
+            div.innerHTML = "<dt></dt><dd></dd>";
+            div.querySelector("dt").textContent = row[0];
+            div.querySelector("dd").textContent = row[1];
+            fuelDl.appendChild(div);
+          });
+
+          /* Zone panel */
+          $("zName").textContent = r.zone.noZone
+            ? "No zone — Load One freight is thin here. Treat it like Zone 5 or worse"
+            : "Zone " + r.zone.zone;
+          $("zPay").textContent = fmt(r.payPerLoaded) + " /mi";
+          $("zMin").textContent = fmt(r.minRate) + " /mi";
+          $("zEscape").textContent = r.zone.factor === 0 ? "$0.00 (Zone 1)" : fmt(r.escape) + " (" + r.zone.factor + " mi)";
+
+          var extra = $("zoneExtra");
+          extra.innerHTML = "";
+          var clears = r.payPerLoaded >= r.minRate;
+          var line = document.createElement("div");
+          line.className = clears ? "ok-note" : "warn";
+          line.textContent = clears
+            ? "This load clears Bob's line for this zone (" + fmt(r.payPerLoaded) + " vs " + fmt(r.minRate) + " per loaded mile)."
+            : "This load is under Bob's line for this zone (" + fmt(r.payPerLoaded) + " vs " + fmt(r.minRate) + " per loaded mile).";
+          extra.appendChild(line);
+
+          if(r.zone.effN >= 2 && r.zone.factor > 0){
+            var ask = document.createElement("div");
+            ask.className = "ask";
+            ask.textContent = r.zone.noZone
+              ? "Ask for at least " + fmt(r.escape) + " more to cover getting out of this delivery. If they won't pay it, the answer is no."
+              : "Ask for at least " + fmt(r.escape) + " more to cover getting out of Zone " + r.zone.zone + ". If they won't pay it, the answer is no.";
+            extra.appendChild(ask);
+          }
+          if(r.escape > r.keep && r.zone.factor > 0){
+            var w = document.createElement("div");
+            w.className = "warn";
+            w.textContent = "Getting out costs more than this load pays you.";
+            extra.appendChild(w);
+          }
+
+          /* How it figures */
+          var fl = $("figuringList");
+          fl.innerHTML = "";
+          var netFuel = r.s.payer === "Owner" ? round2(r.fuel - r.first100) : r.fuel;
+          var fig = [
+            ["All-in pay", fmt(r.totalPay)],
+            ["All-in per total mile", fmt(r.allInPerMile) + " /mi"],
+            ["Bob's floor (" + fmt(r.s.floor) + " × " + r.totalMiles + " total mi)", fmt(r.floorTotal)],
+            [r.floorDelta >= 0 ? "Over the floor" : "Short of the floor", fmt(Math.abs(r.floorDelta))],
+            ["Load One pool (" + r.s.lhPct + "% linehaul, " + r.s.fscPct + "% surcharge, " + r.s.accPct + "% accessorials)", fmt(r.pool)],
+            ["Company share (" + r.s.company + "% of linehaul + accessorials pool)", fmt(-r.share)],
+            ["Your take", fmt(r.take)],
+            ["Total miles", String(r.totalMiles)],
+            ["Fuel at " + fmt(d.diesel) + "/gal, " + r.s.mpg + " mpg", fmt(-r.fuel)],
+            ["First 100 deadhead fuel", fmt(r.first100) + (r.s.payer === "Owner" ? " (company pays — added back)" : " (you pay)")],
+            ["Fuel that comes out of your take", fmt(-netFuel)],
+            ["You keep", fmt(r.keep)]
+          ];
+          fig.forEach(function(row){
+            var div = document.createElement("div");
+            div.className = "row";
+            div.innerHTML = "<dt></dt><dd></dd>";
+            div.querySelector("dt").textContent = row[0];
+            div.querySelector("dd").textContent = row[1];
+            fl.appendChild(div);
+          });
+        }
+
+        $("runBtn").addEventListener("click", function(){
+          if(!pending) return;
+          /* Hard guards first: a diesel price outside $2.00–$8.00, or a
+             fuel cost bigger than the whole take, never gets a verdict. */
+          if(!dieselInRange(pending.diesel)){
+            var dw2 = $("dieselWarn");
+            dw2.hidden = false;
+            dw2.textContent = "No verdict — the diesel price reads " + fmt(pending.diesel) + "/gal, outside the normal $2.00–$8.00 range. Check the fuel price: if the pump said $4.70, the field has to read 4.70. Tap “Fix a number,” correct it, and check again.";
+            dw2.scrollIntoView({ behavior:"smooth", block:"center" });
+            return;
+          }
+          var fb2 = fuelExceedsTake(pending);
+          if(fb2){
+            var fw2 = $("fuelWarn");
+            fw2.hidden = false;
+            fw2.textContent = "No verdict — check the fuel price. At " + fmt(pending.diesel) + "/gal the fuel comes to " + fmt(fb2.fuel) + ", more than your whole take of " + fmt(fb2.take) + ". A diesel price read as 470 instead of 4.70 does exactly this. Tap “Fix a number,” correct the diesel price, and check again.";
+            fw2.scrollIntoView({ behavior:"smooth", block:"center" });
+            return;
+          }
+          var cc = milesCrossCheck(pending.linehaul + pending.fsc + pending.acc, pending.deadhead, pending.loaded, shotPrintedAllRpm);
+          if(cc && cc.suspect && !milesOverride){
+            milesOverride = true;
+            var mw2 = $("milesWarn");
+            mw2.hidden = false;
+            mw2.textContent = "No verdict yet — the miles don't match the rate printed on the screenshot (" + fmt(cc.printed) + "/mi printed vs " + fmt(cc.implied) + "/mi from " + pending.deadhead + " + " + pending.loaded + " miles). A wrong miles number is what called a good load a loser. Fix the miles with “Fix a number” — or, if you've checked them by eye against the screenshot and they're right, tap “These numbers are right — run it” once more and it will run.";
+            mw2.scrollIntoView({ behavior:"smooth", block:"center" });
+            return;
+          }
+          confirmed = pending;   // the confirm tap — the first moment any math runs
+          renderVerdict();
+          showStep(3);
+        });
+
+        /* Typing over a screenshot-filled field drops its "from screenshot" mark */
+        ["fLinehaul","fFsc","fAcc","fDeadhead","fLoaded","fPickup","fDelivery"].forEach(function(id){
+          $(id).addEventListener("input", function(){
+            var field = this.closest(".field");
+            if(field) field.classList.remove("filled");
+          });
+        });
+
+        /* ---------- screenshot reading (1 or 2 screenshots) ---------- */
+        var shotDataUrls = []; // [0] = left / first, [1] = right / second — max 2
+        var shotDataUrl = null; // kept as alias to first image for any other code
+        var shotFound = null;
+        var replaceIndex = -1; // which slot the single-file picker is replacing, -1 = append
+        var shotPrintedAllRpm = null; // the $/mi the screenshot itself printed, for the miles cross-check
+        var milesOverride = false;    // driver eyeballed the miles and tapped Run a second time
+
+        function syncShotAlias(){ shotDataUrl = shotDataUrls.length ? shotDataUrls[0] : null; }
+
+        function openShotModal(url){
+          var u = url || shotDataUrls[0];
+          if(!u) return;
+          $("shotModalImg").src = u;
+          $("shotModal").hidden = false;
+        }
+        $("shotModalClose").addEventListener("click", function(){ $("shotModal").hidden = true; });
+
+        function renderShots(){
+          syncShotAlias();
+          var grid = $("shotGrid");
+          grid.innerHTML = "";
+          shotDataUrls.forEach(function(url, idx){
+            var item = document.createElement("div");
+            item.className = "shot-item";
+            var lab = document.createElement("div");
+            lab.className = "shot-item-label";
+            lab.textContent = idx === 0 ? "← Left · Screenshot 1" : "Screenshot 2 · Right →";
+            var img = document.createElement("img");
+            img.src = url;
+            img.alt = "Load offer screenshot " + (idx + 1) + " — tap to view full screen";
+            img.addEventListener("click", (function(u){ return function(){ openShotModal(u); }; })(url));
+            var acts = document.createElement("div");
+            acts.className = "shot-item-actions";
+            var rep = document.createElement("button");
+            rep.type = "button"; rep.className = "btn secondary"; rep.style.marginTop = "0"; rep.textContent = "Replace";
+            rep.addEventListener("click", (function(i){ return function(){ replaceIndex = i; $("shotFile2").click(); }; })(idx));
+            var rem = document.createElement("button");
+            rem.type = "button"; rem.className = "btn secondary"; rem.style.marginTop = "0"; rem.textContent = "Remove";
+            rem.addEventListener("click", (function(i){ return function(){ removeShot(i); }; })(idx));
+            acts.appendChild(rep); acts.appendChild(rem);
+            item.appendChild(lab); item.appendChild(img); item.appendChild(acts);
+            grid.appendChild(item);
+          });
+          if(shotDataUrls.length === 1){
+            var add = document.createElement("div");
+            add.className = "shot-add-slot";
+            add.setAttribute("role","button"); add.setAttribute("tabindex","0");
+            add.setAttribute("aria-label","Add a second screenshot for a split offer");
+            add.innerHTML = '<div class="plus">+</div><div class="t">Add Screenshot 2</div><div class="s">Only if this offer was split across two screenshots</div>';
+            add.addEventListener("click", function(){ replaceIndex = -1; $("shotFile").click(); });
+            add.addEventListener("keydown", function(e){ if(e.key === "Enter" || e.key === " "){ e.preventDefault(); replaceIndex = -1; $("shotFile").click(); } });
+            grid.appendChild(add);
+          }
+          var has = shotDataUrls.length > 0;
+          $("shotPreviewWrap").hidden = !has;
+          $("shotDrop").hidden = has;
+          /* Confirm screen — show both, left = #1, right = #2 */
+          var cg = $("confirmShotGrid");
+          cg.innerHTML = "";
+          shotDataUrls.forEach(function(url, idx){
+            var fig = document.createElement("figure");
+            var im = document.createElement("img");
+            im.src = url; im.alt = "Load offer screenshot " + (idx + 1);
+            im.addEventListener("click", (function(u){ return function(){ openShotModal(u); }; })(url));
+            var cap = document.createElement("figcaption");
+            cap.textContent = idx === 0 ? "Screenshot 1 — left" : "Screenshot 2 — right";
+            fig.appendChild(im); fig.appendChild(cap);
+            cg.appendChild(fig);
+          });
+          if(shotDataUrls.length === 1){ cg.style.gridTemplateColumns = "1fr"; } else { cg.style.gridTemplateColumns = "1fr 1fr"; }
+          $("confirmShotWrap").hidden = !has;
+        }
+        function removeShot(idx){
+          shotDataUrls.splice(idx, 1);
+          shotFound = null; shotPrintedAllRpm = null; milesOverride = false;
+          if(shotDataUrls.length === 0){
+            $("ocrStatus").hidden = true;
+            $("shotFile").value = ""; $("shotFile2").value = "";
+          }
+          renderShots();
+          if(shotDataUrls.length) runOcr();
+        }
+
+        function setOcrStatus(cls, text, pct){
+          var box = $("ocrStatus");
+          box.hidden = false;
+          box.className = "ocr-status" + (cls ? " " + cls : "");
+          $("ocrStatusText").textContent = text;
+          if(typeof pct === "number"){
+            $("ocrBarWrap").hidden = false;
+            $("ocrBar").style.width = Math.round(pct * 100) + "%";
+          } else {
+            $("ocrBarWrap").hidden = true;
+          }
+        }
+
+        /* ---------- label-anchored reading (proven in Milton's Fast checker) ----------
+           Numbers are cleaned (O->0, l->1) and only trusted when pinned to
+           their label on the SAME line. Miles come in both orders —
+           "Deadhead: 73" and Load One's "73 deadhead miles" — and a
+           number may never reach across a line break to claim a label.
+           (The old reader only looked AFTER the keyword, so "73 deadhead
+           miles" fell through to the next number on the page — Pieces: 1
+           became the deadhead and $480.76 became 481 loaded miles.) */
+        function cleanNum(v){
+          if(v == null) return null;
+          var t = String(v).replace(/[$,\s]/g, "").replace(/[Oo]/g, "0").replace(/[lI|]/g, "1").replace(/\.$/, "");
+          if(!/^\d+(\.\d+)?$/.test(t)) return null;
+          var n = parseFloat(t);
+          return isNaN(n) ? null : n;
+        }
+        function parseMoneyNear(text, labelRes){
+          for(var i = 0; i < labelRes.length; i++){
+            var src = labelRes[i].source, m, v;
+            m = text.match(new RegExp(src + "[^$\\d\\n]{0,30}?\\$?\\s*([0-9][0-9,]*\\.\\d{2}|[0-9][0-9,]*)", "i"));
+            if(m){ v = cleanNum(m[1]); if(v != null) return v; }
+            m = text.match(new RegExp(src + "[^\\d\\n]{0,24}\\n\\s*\\$?\\s*([0-9][0-9,]*\\.\\d{2}|[0-9][0-9,]*)", "i"));
+            if(m){ v = cleanNum(m[1]); if(v != null) return v; }
+            m = text.match(new RegExp(src + "[^$\\d\\n]{0,30}?\\$?\\s*([0-9][0-9,]*)\\s+([0-9]{2})\\b", "i"));
+            if(m){ v = cleanNum(m[1] + "." + m[2]); if(v != null) return v; }
+          }
+          return null;
+        }
+        function parseMilesNear(text, beforeRes, afterRes){
+          var i, m, v;
+          for(i = 0; i < beforeRes.length; i++){
+            m = text.match(new RegExp("([0-9][0-9,]*)[ \\t]*" + beforeRes[i].source, "i"));
+            if(m){ v = cleanNum(m[1]); if(v != null) return v; }
+          }
+          for(i = 0; i < afterRes.length; i++){
+            m = text.match(new RegExp(afterRes[i].source + "[^\\d\\n]{0,24}?([0-9][0-9,]*)", "i"));
+            if(m){ v = cleanNum(m[1]); if(v != null) return v; }
+          }
+          return null;
+        }
+        /* The all-in total: a labeled "Total", or the big number Load One
+           sets just above "Estimated Loaded Miles Pay". That header is a
+           PAY label — it is never a source of miles. */
+        function parseTotalPay(text){
+          var m = text.match(/total\s*(?:pay|amount|rate|revenue)?[^$\d\n]{0,20}\$?\s*([0-9][0-9,]*\.\d{2})/i);
+          if(m){ var v = cleanNum(m[1]); if(v != null) return v; }
+          var ei = text.search(/estimated/i);
+          if(ei !== -1){
+            var before = text.slice(Math.max(0, ei - 90), ei);
+            var toks = before.match(/\$?\s*[0-9][0-9,]*\.\d{2}(?!\s*\/\s*mi)|\$?\s*[0-9][0-9,]*\s+[0-9]{2}\b(?!\s*\/\s*mi)/g);
+            var best = null, ti, tok, tv, parts;
+            if(toks){
+              for(ti = 0; ti < toks.length; ti++){
+                tok = toks[ti].trim(); tv = null;
+                if(/\d\.\d{2}/.test(tok)) tv = cleanNum(tok);
+                else { parts = tok.replace(/^\$\s*/, "").split(/\s+/); if(parts.length >= 2) tv = cleanNum(parts[0] + "." + parts[1]); }
+                if(tv != null && (best == null || tv > best)) best = tv;
+              }
+            }
+            if(best != null) return best;
+          }
+          return null;
+        }
+        function parsePrintedRates(text){
+          var allRpm = null, loadedRpm = null, m;
+          m = text.match(/\$\s*([0-9][0-9,]*\.\d{2})\s*\/\s*mi[^\n]{0,16}all\s*rpm/i) || text.match(/\$\s*([0-9][0-9,]*\.\d{2})\s*\/\s*mi\s*\n\s*all\s*rpm/i) || text.match(/all\s*rpm[^\n]{0,20}\$?\s*([0-9][0-9,]*\.\d{2})/i);
+          if(m) allRpm = cleanNum(m[1]);
+          m = text.match(/loaded\s*rpm[^\n]{0,20}\$?\s*([0-9][0-9,]*\.\d{2})/i) || text.match(/\$\s*([0-9][0-9,]*\.\d{2})\s*\/\s*mi[^\n]{0,16}loaded\s*rpm/i);
+          if(m) loadedRpm = cleanNum(m[1]);
+          return { allRpm: allRpm, loadedRpm: loadedRpm };
+        }
+        /* Cross-check: the miles we read must reproduce the $/mi the
+           screenshot itself prints. If they don't, the miles are wrong
+           (or the rate was misread) — no verdict may ride on them. */
+        function milesCrossCheck(totalPay, deadhead, loaded, printedAllRpm){
+          if(printedAllRpm == null || !(printedAllRpm > 0)) return null;
+          if(totalPay == null || !(totalPay > 0)) return null;
+          if(deadhead == null || loaded == null) return null;
+          var miles = deadhead + loaded;
+          if(!(miles > 0)) return null;
+          var implied = totalPay / miles;
+          var diff = Math.abs(implied - printedAllRpm);
+          var suspect = diff > 0.30 && diff > printedAllRpm * 0.12;
+          return { implied: implied, printed: printedAllRpm, suspect: suspect };
+        }
+
+        function parseOfferText(raw){
+          var clean = (raw || "").replace(/\r/g, "").replace(/[‘’]/g, "'").replace(/—/g, "-")
+                          .replace(/(\d)\.\s+(\d{2})\b/g, "$1.$2");
+          /* "Estimated Loaded Miles Pay" is a pay header, never miles:
+             blank it out of the text the miles reader sees. */
+          var milesText = clean.replace(/estimated\s+loaded\s+miles?\s+pay/gi, "ESTIMATED PAY HEADER");
+          var found = {};
+
+          var linehaul = parseMoneyNear(clean, [/line\s*hau[l1i]/, /linehaul/]);
+          var fsc = parseMoneyNear(clean, [/fuel\s*surcharge/, /\bfsc\b/, /\bf[5s]c\b/, /surcharge/]);
+          var acc = parseMoneyNear(clean, [/accessorial/, /detention/, /tarp\s*fee/]);
+          var total = parseTotalPay(clean);
+          if(total == null){
+            var tm = clean.match(/(?:total\s*pay|all[-\s]?in|gross\s*pay|offer\s*amount)[^$\d\n]{0,20}\$?\s*([0-9][0-9,]*\.\d{2})/i);
+            if(tm) total = cleanNum(tm[1]);
+          }
+          if(linehaul == null && total != null && fsc != null && total > fsc){ linehaul = round2(total - fsc - (acc || 0)); found.fromTotal = true; }
+          else if(fsc == null && total != null && linehaul != null && total > linehaul){ fsc = round2(total - linehaul - (acc || 0)); found.fromTotal = true; }
+          else if(linehaul == null && fsc == null && total != null){ linehaul = total; fsc = 0; found.fromTotal = true; }
+          if(linehaul != null) found.linehaul = linehaul;
+          if(fsc != null) found.fsc = fsc;
+          if(acc != null) found.acc = acc;
+
+          var deadhead = parseMilesNear(milesText,
+            [/dead\s*head\s*miles?/, /deadhead\s*miles?/, /dead\s*head\b/, /deadhead\b/],
+            [/dead\s*head\s*(?:miles?)?\s*[:\-]?/, /deadhead\s*(?:miles?)?\s*[:\-]?/, /\bempty\s*[:\-]?/]);
+          var loaded = parseMilesNear(milesText,
+            [/loaded\s*miles?/, /loaded\s+(?!rpm\b)/],
+            [/loaded\s*miles?\s*[:\-]?/, /loaded\s*[:\-]/]);
+          var totalMiles = parseMilesNear(milesText, [/total\s*miles?/], [/total\s*miles?\s*[:\-]?/]);
+          if(totalMiles != null){
+            if(deadhead == null && loaded != null && totalMiles > loaded) deadhead = totalMiles - loaded;
+            else if(loaded == null && deadhead != null && totalMiles > deadhead) loaded = totalMiles - deadhead;
+          }
+          var rates = parsePrintedRates(clean);
+          if(total != null && (loaded == null || deadhead == null)){
+            if(loaded == null && rates.loadedRpm != null && rates.loadedRpm > 0){
+              var lv = Math.round(total / rates.loadedRpm);
+              if(lv > 0 && lv < 4000) loaded = lv;
+            }
+            if(rates.allRpm != null && rates.allRpm > 0){
+              var tmi = Math.round(total / rates.allRpm);
+              if(deadhead == null && loaded != null){ var dv = tmi - loaded; if(dv >= 0 && dv < 2000) deadhead = dv; }
+              else if(loaded == null && deadhead != null){ var lv2 = tmi - deadhead; if(lv2 > 0 && lv2 < 4000) loaded = lv2; }
+            }
+          }
+          if(deadhead != null) found.deadhead = Math.round(deadhead);
+          if(loaded != null) found.loaded = Math.round(loaded);
+          if(total != null) found.printedTotal = total;
+          if(rates.allRpm != null) found.printedAllRpm = rates.allRpm;
+          if(rates.loadedRpm != null) found.printedLoadedRpm = rates.loadedRpm;
+          var payForCheck = (linehaul != null || fsc != null) ? round2((linehaul || 0) + (fsc || 0) + (acc || 0)) : total;
+          var cc = milesCrossCheck(payForCheck, found.deadhead, found.loaded, rates.allRpm);
+          if(cc){ found.impliedAllRpm = cc.implied; found.milesSuspect = cc.suspect; }
+
+          /* Places: "City, ST" pairs in reading order — first pickup, last delivery */
+          var stateHits = [];
+          var sre = /,\s*([A-Z]{2})\b/g, sm;
+          var upper = clean.toUpperCase();
+          while((sm = sre.exec(upper)) !== null){ if(STATES.indexOf(sm[1]) !== -1) stateHits.push(sm[1]); }
+          if(stateHits.length >= 1) found.pickup = stateHits[0];
+          if(stateHits.length >= 2) found.delivery = stateHits[stateHits.length - 1];
+
+          found.raw = raw || "";
+          return found;
+        }
+
+        function foundCount(f){
+          var n = 0;
+          ["linehaul","fsc","acc","deadhead","loaded","pickup","delivery"].forEach(function(k){ if(f && f[k] !== undefined && f[k] !== "" && !(typeof f[k] === "number" && isNaN(f[k]))) n++; });
+          return n;
+        }
+
+        function showFound(f){
+          var dl = $("foundList");
+          dl.innerHTML = "";
+          var rows = [];
+          if(f.linehaul !== undefined) rows.push(["Linehaul" + (f.fromTotal ? " (from the total read)" : ""), fmt(f.linehaul)]);
+          if(f.fsc !== undefined) rows.push(["Fuel surcharge", fmt(f.fsc)]);
+          if(f.acc !== undefined) rows.push(["Accessorials", fmt(f.acc)]);
+          if(f.deadhead !== undefined) rows.push(["Deadhead miles", String(f.deadhead)]);
+          if(f.loaded !== undefined) rows.push(["Loaded miles", String(f.loaded)]);
+          if(f.printedAllRpm !== undefined) rows.push(["Screenshot prints (all-in)", fmt(f.printedAllRpm) + " /mi"]);
+          if(f.impliedAllRpm !== undefined && f.deadhead !== undefined && f.loaded !== undefined) rows.push(["These miles work out to", fmt(f.impliedAllRpm) + " /mi" + (f.milesSuspect ? " — DOES NOT MATCH" : "")]);
+          if(f.pickup) rows.push(["Pickup", f.pickup]);
+          if(f.delivery) rows.push(["Delivery", f.delivery]);
+          rows.forEach(function(r){
+            var div = document.createElement("div");
+            div.className = "row";
+            div.innerHTML = "<dt></dt><dd></dd>";
+            div.querySelector("dt").textContent = r[0];
+            div.querySelector("dd").textContent = r[1];
+            dl.appendChild(div);
+          });
+          dl.hidden = rows.length === 0;
+          $("useFoundBtn").hidden = rows.length === 0;
+        }
+
+        function applyFound(){
+          if(!shotFound) return;
+          var f = shotFound;
+          var map = [
+            ["linehaul","fLinehaul"],["fsc","fFsc"],["acc","fAcc"],
+            ["deadhead","fDeadhead"],["loaded","fLoaded"],["pickup","fPickup"],["delivery","fDelivery"]
+          ];
+          map.forEach(function(pair){
+            var key = pair[0], id = pair[1];
+            if(f[key] === undefined || f[key] === "") return;
+            var el = $(id);
+            el.value = f[key];
+            var field = el.closest(".field");
+            if(field) field.classList.add("filled");
+          });
+          currentCase = null; milesOverride = false;
+          $("formErr").classList.remove("show");
+          setOcrStatus("good", "Filled in below from your screenshot(s). Check every number against the screenshot(s) — fix anything that's off — then tap “Check these numbers.”");
+          $("foundList").hidden = true;
+          $("useFoundBtn").hidden = true;
+          var formCard = $("offerForm");
+          if(formCard) formCard.scrollIntoView({ behavior:"smooth", block:"start" });
+        }
+        $("useFoundBtn").addEventListener("click", applyFound);
+
+        /* ---------- screenshot reading: lazy-loaded, timed, never silent ----------
+           The reader library loads on demand (never as a blocking page
+           script), every read is raced against a hard clock, a ticker
+           reports elapsed seconds the whole time, and any stall ends in
+           a plain failure message with a retry — never a silent hang. */
+        var tessPromise = null;
+        function loadTesseract(){
+          if(typeof window.Tesseract !== "undefined" && window.Tesseract.recognize) return Promise.resolve(true);
+          if(tessPromise) return tessPromise;
+          tessPromise = new Promise(function(resolve){
+            var done = false;
+            function finish(ok){ if(done) return; done = true; if(!ok) tessPromise = null; resolve(ok); }
+            var sc = document.createElement("script");
+            sc.src = "https://cdn.jsdelivr.net/npm/tesseract.js@5.0.5/dist/tesseract.min.js";
+            sc.onload = function(){ finish(typeof window.Tesseract !== "undefined" && !!window.Tesseract.recognize); };
+            sc.onerror = function(){ finish(false); };
+            document.head.appendChild(sc);
+            setTimeout(function(){ finish(typeof window.Tesseract !== "undefined" && !!window.Tesseract.recognize); }, 25000);
+          });
+          return tessPromise;
+        }
+        var ocrBusy = false;
+        var ocrToken = 0;
+        function runOcr(){
+          if(ocrBusy || !shotDataUrls.length) return;
+          ocrBusy = true;
+          var token = ++ocrToken;
+          shotFound = null; shotPrintedAllRpm = null; milesOverride = false;
+          $("foundList").hidden = true;
+          $("useFoundBtn").hidden = true;
+          $("ocrRetryBtn").hidden = true;
+          var total = shotDataUrls.length;
+          var startedAt = Date.now();
+          var lastPct = 0, stage = "Loading the reader…";
+          setOcrStatus("working", stage + " 0s — keep this page open.", 0.01);
+          var ticker = setInterval(function(){
+            if(token !== ocrToken) return;
+            var secs = Math.round((Date.now() - startedAt) / 1000);
+            setOcrStatus("working", stage + " " + secs + "s elapsed — keep this page open. If a read passes about a minute it stops itself and tells you.", lastPct > 0 ? lastPct : 0.01);
+          }, 1000);
+          function stopTicker(){ clearInterval(ticker); ocrBusy = false; }
+          function fail(msg){
+            if(token !== ocrToken) return;
+            stopTicker();
+            setOcrStatus("warn", msg + " Your screenshot(s) stay pinned above and on the confirm screen — type the numbers below while looking at them, or tap “Try reading again.”");
+            $("ocrRetryBtn").hidden = false;
+          }
+          function recognizeWithTimeout(url, idx){
+            stage = "Reading screenshot " + (idx + 1) + " of " + total + "…";
+            var rec = window.Tesseract.recognize(url, "eng", {
+              logger: function(m){
+                if(token !== ocrToken) return;
+                if(m && m.status === "recognizing text" && typeof m.progress === "number"){
+                  lastPct = (idx + m.progress) / total;
+                  var secs = Math.round((Date.now() - startedAt) / 1000);
+                  setOcrStatus("working", stage + " " + Math.round(lastPct * 100) + "% · " + secs + "s elapsed — keep this page open.", lastPct);
+                }
+              }
+            }).then(function(result){ return result && result.data ? result.data.text : ""; });
+            var limit = new Promise(function(resolve, reject){
+              setTimeout(function(){ reject(new Error("read timed out")); }, 55000);
+            });
+            return Promise.race([rec, limit]);
+          }
+          loadTesseract().then(function(ok){
+            if(token !== ocrToken) return;
+            if(!ok){ fail("The reader couldn't download on this connection."); return; }
+            var texts = [];
+            var chain = Promise.resolve();
+            shotDataUrls.forEach(function(url, idx){
+              chain = chain.then(function(){
+                if(token !== ocrToken) return null;
+                return recognizeWithTimeout(url, idx).then(function(t){ texts.push(t || ""); });
+              });
+            });
+            chain.then(function(){
+              if(token !== ocrToken) return;
+              stopTicker();
+              var combined = texts.join("\n");
+              var f = parseOfferText(combined);
+              shotFound = f;
+              shotPrintedAllRpm = (f.printedAllRpm !== undefined) ? f.printedAllRpm : null;
+              var n = foundCount(f);
+              if(f.milesSuspect){
+                setOcrStatus("warn", "Read it — but the miles don't line up with the rate printed on the screenshot (" + fmt(f.printedAllRpm) + "/mi printed vs " + fmt(f.impliedAllRpm) + "/mi from the miles read). Check the deadhead and loaded miles by eye before you use these numbers — a wrong miles number means a wrong verdict.");
+                showFound(f);
+              } else if(n >= 3){
+                setOcrStatus("good", "Here's what I read off " + (total === 2 ? "both screenshots together" : "it") + " in " + Math.round((Date.now() - startedAt) / 1000) + "s — check it before you use it. A misread digit means a wrong verdict, so if anything looks off, don't use it; type instead.");
+                showFound(f);
+              } else if(n >= 1){
+                setOcrStatus("warn", "I could only read part of that. Here's what I got — fill the rest in by eye below; the screenshot(s) stay on the confirm screen so you can check.");
+                showFound(f);
+                $("ocrRetryBtn").hidden = false;
+              } else {
+                setOcrStatus("warn", "I couldn't pull numbers off that — it may be too small, blurry, or cropped. Try closer, straight-on screenshots, or type the numbers below while looking at them.");
+                $("ocrRetryBtn").hidden = false;
+              }
+            }).catch(function(){
+              fail("The reading timed out or didn't finish — the connection may be slow.");
+            });
+          });
+        }
+        $("readAgainBtn").addEventListener("click", runOcr);
+        $("ocrRetryBtn").addEventListener("click", runOcr);
+
+        function readFileAsUrl(file){
+          return new Promise(function(resolve, reject){
+            var reader = new FileReader();
+            reader.onload = function(){ resolve(reader.result); };
+            reader.onerror = reject;
+            reader.readAsDataURL(file);
+          });
+        }
+        function loadShotFiles(fileList){
+          if(!fileList || !fileList.length) return;
+          var files = Array.prototype.slice.call(fileList).filter(function(f){ return f && (!f.type || f.type.indexOf("image/") === 0); });
+          if(!files.length){
+            setOcrStatus("warn", "That file isn't an image. Pick screenshot(s) (PNG or JPG) of the load offer.");
+            return;
+          }
+          /* If replacing a single slot, only use the first file */
+          if(replaceIndex >= 0 && replaceIndex < shotDataUrls.length){
+            var target = replaceIndex; replaceIndex = -1;
+            readFileAsUrl(files[0]).then(function(url){
+              shotDataUrls[target] = url;
+              document.querySelectorAll(".field.filled").forEach(function(el){ el.classList.remove("filled"); });
+              renderShots(); runOcr();
+            });
+            return;
+          }
+          var room = 2 - shotDataUrls.length;
+          if(room <= 0){
+            setOcrStatus("warn", "You already have 2 screenshots — that's the max. Remove one first if you need to swap it.");
+            return;
+          }
+          if(files.length > room){
+            setOcrStatus("warn", "Only 2 screenshots can be used. I kept the first " + room + " — remove one above if you need a different one.");
+            files = files.slice(0, room);
+          }
+          var promises = files.map(readFileAsUrl);
+          Promise.all(promises).then(function(urls){
+            urls.forEach(function(u){ shotDataUrls.push(u); });
+            document.querySelectorAll(".field.filled").forEach(function(el){ el.classList.remove("filled"); });
+            renderShots(); runOcr();
+          });
+          $("shotFile").value = ""; $("shotFile2").value = "";
+        }
+        function loadShotFile(file){ if(file) loadShotFiles([file]); }
+        function clearShot(){
+          shotDataUrls = []; shotDataUrl = null; shotFound = null; replaceIndex = -1; shotPrintedAllRpm = null; milesOverride = false;
+          $("ocrStatus").hidden = true;
+          $("shotFile").value = ""; $("shotFile2").value = "";
+          renderShots();
+        }
+        $("shotRemoveBtn").addEventListener("click", clearShot);
+        $("shotDrop").addEventListener("click", function(){ replaceIndex = -1; $("shotFile").click(); });
+        $("shotDrop").addEventListener("keydown", function(e){ if(e.key === "Enter" || e.key === " "){ e.preventDefault(); replaceIndex = -1; $("shotFile").click(); } });
+        $("shotFile").addEventListener("change", function(){ loadShotFiles(this.files); });
+        $("shotFile2").addEventListener("change", function(){ loadShotFiles(this.files); });
+        ["dragover","dragenter"].forEach(function(ev){
+          $("shotDrop").addEventListener(ev, function(e){ e.preventDefault(); });
+          var w = $("shotPreviewWrap"); if(w) w.addEventListener(ev, function(e){ e.preventDefault(); });
+        });
+        function handleDrop(e){
+          e.preventDefault();
+          if(e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files.length) loadShotFiles(e.dataTransfer.files);
+        }
+        $("shotDrop").addEventListener("drop", handleDrop);
+        $("shotPreviewWrap").addEventListener("drop", handleDrop);
+        document.addEventListener("paste", function(e){
+          if(currentStep !== 1) return;
+          if(shotDataUrls.length >= 2) return;
+          var items = (e.clipboardData || {}).items || [];
+          for(var i = 0; i < items.length; i++){
+            if(items[i].type && items[i].type.indexOf("image/") === 0){ loadShotFile(items[i].getAsFile()); break; }
+          }
+        });
+
+        /* ---------- settings wiring ---------- */
+        /* Diesel fields: if a value lands in the box with its decimal
+           point stripped (470 for $4.70), rewrite it with the point
+           restored when the field loses focus, so what the driver sees
+           is the price the math will use. */
+        ["fDiesel","sTaDiesel","sSheetzDiesel"].forEach(function(id){
+          var el = $(id);
+          if(!el) return;
+          el.addEventListener("change", function(){
+            var v = parseDieselValue(el.value);
+            if(isNaN(v)) return;
+            var plain = parseFloat(String(el.value).replace(/[$,\s]/g, ""));
+            if(plain !== v) el.value = v.toFixed(2);
+            if(id !== "fDiesel") onSettings();
+          });
+        });
+        function syncSplit(changed){
+          var drv = num("sDriver"), comp = num("sCompany");
+          if(changed === "driver" && !isNaN(drv)){ $("sCompany").value = Math.round((100 - drv) * 100) / 100; }
+          if(changed === "company" && !isNaN(comp)){ $("sDriver").value = Math.round((100 - comp) * 100) / 100; }
+        }
+        $("sDriver").addEventListener("input", function(){ syncSplit("driver"); onSettings(); });
+        $("sCompany").addEventListener("input", function(){ syncSplit("company"); onSettings(); });
+        ["sLhPct","sFscPct","sAccPct","sMpg","sLine","sFloor","sDay","sTaDiesel","sSheetzDiesel","sBase","sStep"].forEach(function(id){
+          $(id).addEventListener("input", onSettings);
+        });
+        function setSheetz(near){
+          sheetzNearby = near;
+          $("segSheetzNo").className = near ? "" : "on";
+          $("segSheetzYes").className = near ? "on" : "";
+          onSettings();
+        }
+        $("segSheetzNo").addEventListener("click", function(){ setSheetz(false); });
+        $("segSheetzYes").addEventListener("click", function(){ setSheetz(true); });
+        function setPayer(p){
+          first100Payer = p;
+          $("segDriver").className = p === "Driver" ? "on" : "";
+          $("segOwner").className = p === "Owner" ? "on" : "";
+          onSettings();
+        }
+        $("segDriver").addEventListener("click", function(){ setPayer("Driver"); });
+        $("segOwner").addEventListener("click", function(){ setPayer("Owner"); });
+        function onSettings(){
+          renderZoneTable();
+          if(currentStep === 3 && confirmed) renderVerdict(); // changing settings re-runs the current verdict
+        }
+      })();
+    </script>
+  </body>
+</html>
